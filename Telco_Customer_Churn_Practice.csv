@@ -1,0 +1,1001 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+TEL00001,Female,0,No,Yes,65,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Month-to-month,No,Credit card (automatic),21.83,1454.25,No
+TEL00002,Male,1,No,No,30,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),97.76,2936.79,Yes
+TEL00003,Male,1,Yes,No,70,Yes,No,Fiber optic,No,Yes,No,Yes,No internet service,No,One year,Yes,Electronic check,36.19,2532.2,No
+TEL00004,Female,0,Yes,No,41,Yes,Yes,DSL,Yes,No,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),79.87,3248.8,No
+TEL00005,Female,0,No,Yes,28,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No internet service,Month-to-month,No,Credit card (automatic),88.11,2486.19,Yes
+TEL00006,Male,0,No,Yes,0,Yes,No,Fiber optic,No,No,No internet service,Yes,No internet service,No internet service,Month-to-month,Yes,Mailed check,47.94,0.0,Yes
+TEL00007,Female,0,No,No,44,Yes,Yes,Fiber optic,Yes,Yes,No,No internet service,No,Yes,One year,No,Mailed check,76.93,3367.77,No
+TEL00008,Male,0,Yes,No,47,Yes,Yes,Fiber optic,Yes,No internet service,No,No,Yes,Yes,Two year,Yes,Electronic check,44.03,2074.41,No
+TEL00009,Female,0,Yes,No,70,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Credit card (automatic),114.63,7982.03,No
+TEL00010,Female,0,No,No,52,Yes,No,Fiber optic,Yes,No,No internet service,No internet service,Yes,No internet service,Two year,Yes,Credit card (automatic),106.02,5472.16,No
+TEL00011,Male,0,Yes,No,2,Yes,No,DSL,No,No internet service,Yes,No internet service,No,No,One year,Yes,Electronic check,48.8,69.6,No
+TEL00012,Male,1,Yes,No,41,Yes,No phone service,Fiber optic,No internet service,No,No internet service,No,No internet service,Yes,One year,No,Bank transfer (automatic),72.88,2996.82,No
+TEL00013,Male,0,No,Yes,54,No,No phone service,DSL,No internet service,Yes,Yes,No,No,No internet service,Month-to-month,Yes,Mailed check,70.06,3783.16,No
+TEL00014,Male,0,No,Yes,36,Yes,No,Fiber optic,Yes,No,No internet service,No internet service,No,No,One year,No,Bank transfer (automatic),116.0,4202.22,No
+TEL00015,Male,0,No,Yes,31,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,59.4,1818.4,No
+TEL00016,Male,0,Yes,No,59,Yes,No,DSL,No internet service,No,Yes,No internet service,No,No internet service,Month-to-month,No,Credit card (automatic),76.22,4511.35,No
+TEL00017,Male,0,Yes,Yes,44,Yes,Yes,Fiber optic,No,No,Yes,Yes,No internet service,No internet service,Month-to-month,Yes,Mailed check,112.87,4963.43,No
+TEL00018,Female,0,No,Yes,49,Yes,No,Fiber optic,No,No,No internet service,No,Yes,No,Two year,Yes,Credit card (automatic),36.28,1754.14,No
+TEL00019,Male,0,Yes,No,33,Yes,No,Fiber optic,No,No internet service,No internet service,No,No,Yes,One year,Yes,Electronic check,75.05,2486.28,No
+TEL00020,Female,0,Yes,Yes,20,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,Two year,Yes,Bank transfer (automatic),30.57,609.75,No
+TEL00021,Male,1,Yes,Yes,37,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Mailed check,81.75,3009.02,No
+TEL00022,Female,0,No,No,70,Yes,No,No,No,No,Yes,Yes,No,No,Two year,No,Credit card (automatic),56.57,3960.95,No
+TEL00023,Female,0,No,No,43,Yes,No phone service,No,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),116.76,5017.44,No
+TEL00024,Male,0,No,No,51,No,Yes,Fiber optic,No internet service,No,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),61.54,3134.7,No
+TEL00025,Male,0,No,No,9,Yes,No phone service,Fiber optic,No,No,Yes,No,No,No,Two year,Yes,Electronic check,33.62,292.27,No
+TEL00026,Male,0,Yes,Yes,72,No,Yes,Fiber optic,Yes,No,No internet service,No internet service,No,No internet service,Two year,Yes,Bank transfer (automatic),103.4,7412.18,No
+TEL00027,Female,1,Yes,No,17,Yes,No,Fiber optic,No,No internet service,No internet service,No,No,No internet service,Month-to-month,Yes,Electronic check,102.09,1737.4,Yes
+TEL00028,Male,1,Yes,No,70,Yes,No phone service,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,89.49,6244.23,Yes
+TEL00029,Male,0,Yes,No,32,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No internet service,Yes,Two year,No,Electronic check,94.88,3010.65,No
+TEL00030,Female,0,Yes,No,67,No,Yes,DSL,No internet service,Yes,No internet service,No internet service,Yes,No,Month-to-month,No,Electronic check,46.47,3107.47,No
+TEL00031,Female,0,Yes,No,65,Yes,No,DSL,No,No,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),84.21,5492.0,Yes
+TEL00032,Female,0,Yes,No,55,Yes,No,No,No,Yes,No,Yes,No internet service,Yes,Month-to-month,Yes,Electronic check,23.8,1313.64,No
+TEL00033,Female,0,No,No,66,Yes,Yes,DSL,No internet service,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),39.69,2606.26,No
+TEL00034,Male,0,No,Yes,44,Yes,No,Fiber optic,No,Yes,Yes,No internet service,No internet service,No,Month-to-month,Yes,Credit card (automatic),113.23,4967.84,No
+TEL00035,Male,0,Yes,No,61,Yes,No,Fiber optic,No,No,No,No internet service,No,Yes,Two year,Yes,Electronic check,93.92,5745.02,No
+TEL00036,Female,0,No,No,12,Yes,Yes,DSL,Yes,No internet service,No,No,No internet service,No,Two year,No,Bank transfer (automatic),43.07,456.92,No
+TEL00037,Male,0,No,No,5,Yes,No,No,Yes,No,No,No,No,No internet service,Two year,Yes,Mailed check,31.14,175.63,No
+TEL00038,Male,0,No,No,39,Yes,No,DSL,No,Yes,No,No,No internet service,No,Month-to-month,No,Mailed check,114.89,4433.86,No
+TEL00039,Female,0,No,Yes,59,Yes,Yes,No,No,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),31.22,1806.59,No
+TEL00040,Male,0,Yes,No,55,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),45.71,2501.19,No
+TEL00041,Female,1,No,No,38,Yes,Yes,DSL,No,No internet service,No,Yes,No,No internet service,Month-to-month,No,Bank transfer (automatic),38.26,1508.13,Yes
+TEL00042,Male,0,Yes,No,38,Yes,No phone service,DSL,No,No,No internet service,No internet service,Yes,Yes,Month-to-month,Yes,Electronic check,20.75,830.44,No
+TEL00043,Male,0,Yes,No,44,Yes,No,DSL,No internet service,No,Yes,No internet service,Yes,No,One year,Yes,Bank transfer (automatic),51.41,2279.7,No
+TEL00044,Female,1,Yes,Yes,63,No,No,Fiber optic,No internet service,No internet service,Yes,Yes,No internet service,No,Two year,Yes,Mailed check,117.42,7406.37,No
+TEL00045,Female,0,Yes,No,61,Yes,No,DSL,Yes,No,No internet service,Yes,Yes,No,Month-to-month,No,Mailed check,54.19,3259.03,No
+TEL00046,Male,0,Yes,No,8,Yes,Yes,No,No internet service,Yes,No,Yes,No,Yes,Month-to-month,No,Credit card (automatic),70.43,567.36,No
+TEL00047,Female,0,Yes,No,43,Yes,No,DSL,No internet service,No,No,No,No,No internet service,Month-to-month,Yes,Electronic check,94.59,4053.64,No
+TEL00048,Male,0,No,Yes,27,Yes,No,No,Yes,No,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,75.11,2007.55,No
+TEL00049,Male,0,Yes,No,58,Yes,No,DSL,Yes,No,No,No,No internet service,Yes,Month-to-month,Yes,Mailed check,94.36,5476.75,No
+TEL00050,Male,0,Yes,Yes,36,Yes,No,No,Yes,No internet service,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,86.16,3089.98,Yes
+TEL00051,Male,0,Yes,No,72,No,Yes,DSL,No,Yes,No internet service,Yes,No,No,Month-to-month,No,Credit card (automatic),80.86,5843.65,No
+TEL00052,Female,0,Yes,No,31,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,84.96,2585.36,No
+TEL00053,Female,0,Yes,No,49,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),99.92,4897.96,No
+TEL00054,Female,1,Yes,No,7,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No internet service,Month-to-month,Yes,Mailed check,91.02,615.16,No
+TEL00055,Female,0,Yes,Yes,68,Yes,No,No,Yes,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),99.18,6734.0,No
+TEL00056,Female,0,No,No,11,Yes,No,DSL,No,No,No,No,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),34.56,387.78,No
+TEL00057,Male,0,No,Yes,27,Yes,No,Fiber optic,No internet service,No,No,No,No internet service,No internet service,Month-to-month,No,Mailed check,87.77,2341.86,Yes
+TEL00058,Female,0,No,Yes,61,No,No,Fiber optic,No internet service,Yes,No internet service,Yes,No,Yes,One year,Yes,Credit card (automatic),93.7,5719.81,No
+TEL00059,Male,0,No,No,70,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Credit card (automatic),50.0,3494.69,No
+TEL00060,Male,0,No,Yes,35,Yes,No phone service,DSL,Yes,No,No,Yes,Yes,No internet service,Two year,Yes,Bank transfer (automatic),107.46,3744.59,Yes
+TEL00061,Male,0,No,No,35,No,Yes,DSL,Yes,No,No,No,Yes,No,One year,Yes,Electronic check,50.47,1754.69,No
+TEL00062,Male,0,No,No,3,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),44.38,129.28,Yes
+TEL00063,Female,1,No,No,71,Yes,Yes,DSL,No,No,Yes,No internet service,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),106.71,7557.21,No
+TEL00064,Male,0,No,No,1,Yes,No,DSL,Yes,No internet service,No,No internet service,Yes,No,Month-to-month,Yes,Mailed check,44.7,44.88,No
+TEL00065,Female,0,No,No,1,Yes,No,No,No internet service,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,61.55,54.6,Yes
+TEL00066,Female,0,Yes,No,34,Yes,No,Fiber optic,No,No,Yes,No internet service,No,Yes,Two year,No,Bank transfer (automatic),56.79,1915.58,No
+TEL00067,Male,0,Yes,Yes,0,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Credit card (automatic),109.81,39.75,No
+TEL00068,Female,0,Yes,Yes,11,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Mailed check,65.52,731.1,Yes
+TEL00069,Female,0,Yes,No,45,No,Yes,DSL,No,No internet service,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,89.43,4014.78,Yes
+TEL00070,Female,0,No,No,51,Yes,No,Fiber optic,No,No,No internet service,Yes,Yes,Yes,Month-to-month,No,Electronic check,99.4,5073.05,No
+TEL00071,Male,0,Yes,Yes,21,Yes,Yes,DSL,No,No,Yes,No,No,No internet service,Two year,No,Bank transfer (automatic),82.79,1712.92,Yes
+TEL00072,Female,1,No,No,58,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),114.37,6622.54,No
+TEL00073,Female,0,No,No,44,Yes,No,Fiber optic,No internet service,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),100.25,4403.0,No
+TEL00074,Female,0,No,No,16,Yes,No,Fiber optic,Yes,No internet service,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Mailed check,60.02,929.15,Yes
+TEL00075,Male,1,Yes,No,52,Yes,No,No,Yes,No internet service,No,No,No,Yes,Two year,No,Electronic check,115.08,5993.84,No
+TEL00076,Female,0,Yes,No,43,Yes,No,DSL,No internet service,Yes,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Mailed check,72.46,3103.14,Yes
+TEL00077,Female,1,No,No,59,Yes,No,Fiber optic,Yes,Yes,Yes,No internet service,No,No,One year,Yes,Credit card (automatic),22.26,1304.45,No
+TEL00078,Female,0,No,No,11,Yes,Yes,DSL,Yes,No,No,No internet service,No,Yes,Month-to-month,No,Electronic check,46.0,491.78,No
+TEL00079,Male,1,No,Yes,16,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No internet service,Month-to-month,Yes,Electronic check,82.17,1388.7,No
+TEL00080,Male,0,No,No,22,Yes,No phone service,Fiber optic,No,No internet service,No internet service,No,No,Yes,Two year,No,Credit card (automatic),35.68,768.39,No
+TEL00081,Male,0,No,Yes,24,Yes,No phone service,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),78.41,1830.12,No
+TEL00082,Female,0,Yes,No,64,Yes,No,Fiber optic,Yes,No internet service,Yes,No internet service,No,No internet service,Month-to-month,No,Electronic check,56.16,3554.24,No
+TEL00083,Female,0,Yes,Yes,53,Yes,Yes,Fiber optic,Yes,No,No internet service,Yes,Yes,No,One year,No,Electronic check,73.44,3911.3,Yes
+TEL00084,Male,0,Yes,Yes,39,Yes,Yes,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,20.19,820.82,No
+TEL00085,Male,1,No,Yes,39,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),104.84,4071.72,Yes
+TEL00086,Male,0,No,No,64,No,Yes,Fiber optic,No,No,No,Yes,Yes,No,Two year,No,Credit card (automatic),56.19,3628.13,No
+TEL00087,Female,0,Yes,No,32,Yes,No,Fiber optic,No internet service,Yes,No internet service,No internet service,No,No,Month-to-month,No,Credit card (automatic),34.02,1107.18,No
+TEL00088,Female,0,No,Yes,16,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No internet service,Month-to-month,Yes,Mailed check,63.79,1015.9,No
+TEL00089,Male,0,Yes,No,9,Yes,Yes,No,Yes,No,Yes,No,No internet service,No,Month-to-month,Yes,Mailed check,68.62,611.07,No
+TEL00090,Male,0,Yes,No,24,Yes,No,DSL,Yes,No,No internet service,No,Yes,No internet service,One year,Yes,Credit card (automatic),83.74,2014.28,No
+TEL00091,Female,1,Yes,No,47,Yes,No phone service,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),72.46,3427.56,No
+TEL00092,Male,0,Yes,No,34,Yes,No,Fiber optic,Yes,No internet service,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,24.35,837.83,No
+TEL00093,Male,0,No,No,30,Yes,No,DSL,No,No,No,No,No internet service,No,One year,No,Bank transfer (automatic),107.15,3197.58,Yes
+TEL00094,Female,0,Yes,Yes,35,Yes,No,Fiber optic,Yes,No,No,No,No,No,One year,No,Bank transfer (automatic),65.65,2293.39,No
+TEL00095,Male,0,No,Yes,71,Yes,No phone service,No,No,No,No,No internet service,Yes,No,Two year,No,Electronic check,27.7,2016.23,No
+TEL00096,Female,0,No,No,72,Yes,No,Fiber optic,No,No,No internet service,No,No,No,Month-to-month,Yes,Credit card (automatic),97.28,7010.44,No
+TEL00097,Female,0,Yes,Yes,11,Yes,No,Fiber optic,No internet service,No internet service,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Mailed check,86.02,967.95,No
+TEL00098,Male,0,Yes,No,8,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),84.94,693.02,No
+TEL00099,Male,1,No,No,17,Yes,Yes,No,Yes,No,No,No,No,Yes,One year,Yes,Mailed check,62.69,1072.56,No
+TEL00100,Female,0,Yes,No,62,No,Yes,No,No internet service,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),61.05,3787.82,No
+TEL00101,Male,0,No,No,33,Yes,No,Fiber optic,Yes,Yes,No internet service,No,No,Yes,One year,Yes,Credit card (automatic),73.63,2452.22,No
+TEL00102,Female,0,Yes,No,63,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,25.06,1596.75,No
+TEL00103,Male,1,No,No,47,Yes,Yes,DSL,No,Yes,Yes,Yes,No,Yes,Two year,Yes,Mailed check,49.9,2351.9,No
+TEL00104,Female,0,No,No,40,Yes,Yes,Fiber optic,No,No,No internet service,Yes,No,Yes,Two year,Yes,Credit card (automatic),118.79,4734.26,No
+TEL00105,Male,1,Yes,Yes,20,No,No phone service,No,Yes,No internet service,No internet service,No internet service,Yes,Yes,Month-to-month,Yes,Credit card (automatic),86.22,1734.04,Yes
+TEL00106,Male,0,Yes,Yes,25,Yes,No,Fiber optic,Yes,No,Yes,No internet service,No internet service,Yes,Two year,Yes,Credit card (automatic),61.89,1545.57,No
+TEL00107,Male,1,No,No,10,Yes,No,DSL,No,Yes,No,Yes,No,No,Two year,No,Credit card (automatic),42.24,414.69,No
+TEL00108,Male,0,Yes,Yes,37,Yes,Yes,DSL,No,No,Yes,No,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),94.52,3564.21,No
+TEL00109,Female,0,Yes,No,20,No,No phone service,Fiber optic,No,Yes,Yes,No,No,No internet service,Month-to-month,Yes,Credit card (automatic),46.03,882.12,Yes
+TEL00110,Male,0,Yes,No,21,Yes,No,No,No,No,Yes,No,Yes,No internet service,One year,Yes,Credit card (automatic),36.24,785.0,No
+TEL00111,Female,0,Yes,No,2,Yes,No,DSL,No internet service,No,No internet service,Yes,No,Yes,Month-to-month,No,Electronic check,35.45,49.33,No
+TEL00112,Male,0,No,No,58,Yes,Yes,Fiber optic,No internet service,No,Yes,No internet service,No,No,Month-to-month,Yes,Bank transfer (automatic),92.93,5393.22,No
+TEL00113,Male,1,No,No,68,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,84.28,5795.25,No
+TEL00114,Female,1,Yes,No,36,Yes,No,No,Yes,No,No,No,No,No,Two year,Yes,Bank transfer (automatic),26.98,947.22,No
+TEL00115,Male,0,No,Yes,39,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,No,Mailed check,31.5,1210.4,No
+TEL00116,Male,0,Yes,No,67,Yes,No phone service,No,No,Yes,Yes,No,Yes,No,One year,No,Mailed check,83.38,5586.02,No
+TEL00117,Female,0,Yes,Yes,37,Yes,No,Fiber optic,No,No,Yes,Yes,No internet service,No,Month-to-month,Yes,Credit card (automatic),77.11,2831.89,Yes
+TEL00118,Female,0,No,No,45,Yes,Yes,Fiber optic,Yes,No internet service,No,No internet service,Yes,No,Month-to-month,No,Bank transfer (automatic),88.6,4009.1,Yes
+TEL00119,Female,0,No,No,31,Yes,No,DSL,No,Yes,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),37.8,1158.44,No
+TEL00120,Female,0,Yes,No,37,Yes,No,Fiber optic,Yes,Yes,No,No internet service,No,Yes,Month-to-month,No,Credit card (automatic),92.66,3444.77,No
+TEL00121,Female,0,Yes,No,38,No,Yes,Fiber optic,Yes,Yes,Yes,No internet service,No,No internet service,Month-to-month,Yes,Electronic check,113.61,4283.95,No
+TEL00122,Male,0,No,No,51,Yes,Yes,DSL,No internet service,No,No,No,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),80.11,4040.44,No
+TEL00123,Male,1,No,Yes,44,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,One year,No,Electronic check,39.61,1737.12,Yes
+TEL00124,Female,0,Yes,No,36,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,No,Electronic check,87.95,3126.99,No
+TEL00125,Male,1,Yes,No,5,No,No,Fiber optic,No,Yes,Yes,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,54.31,309.51,Yes
+TEL00126,Male,0,No,No,66,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),24.93,1607.13,No
+TEL00127,Female,0,Yes,No,64,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),50.23,3188.78,No
+TEL00128,Male,0,Yes,No,13,Yes,Yes,DSL,No,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),110.56,1447.62,No
+TEL00129,Male,0,Yes,Yes,21,Yes,No,No,Yes,Yes,No internet service,No internet service,Yes,No,Month-to-month,No,Mailed check,61.11,1268.65,No
+TEL00130,Male,0,Yes,Yes,71,No,No,No,No,No,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),106.47,7521.41,No
+TEL00131,Male,1,Yes,Yes,23,Yes,No,DSL,Yes,No internet service,No,Yes,No,No,Month-to-month,Yes,Mailed check,70.87,1681.01,Yes
+TEL00132,Male,0,No,No,59,Yes,No,DSL,No internet service,Yes,Yes,Yes,No,No,One year,No,Electronic check,71.7,4205.26,Yes
+TEL00133,Female,0,No,No,57,Yes,Yes,DSL,No,No internet service,No,No,No internet service,Yes,One year,Yes,Electronic check,20.52,1164.73,No
+TEL00134,Male,0,No,No,62,Yes,No,Fiber optic,No,Yes,No,No,No,No internet service,Month-to-month,Yes,Electronic check,83.71,5184.79,No
+TEL00135,Male,0,No,No,1,Yes,No phone service,No,Yes,No,No internet service,No,No internet service,Yes,Month-to-month,Yes,Mailed check,30.78,48.54,Yes
+TEL00136,Female,0,Yes,No,35,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,67.87,2387.01,No
+TEL00137,Male,0,Yes,No,41,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,Two year,Yes,Credit card (automatic),46.03,1866.56,No
+TEL00138,Female,0,No,Yes,61,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,59.24,3605.49,No
+TEL00139,Female,0,Yes,No,16,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Mailed check,73.71,1173.69,Yes
+TEL00140,Female,1,No,Yes,22,Yes,Yes,No,No internet service,No,No internet service,No internet service,No internet service,No,Month-to-month,Yes,Credit card (automatic),21.45,490.62,No
+TEL00141,Male,0,No,No,13,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,48.46,600.77,No
+TEL00142,Female,0,Yes,No,55,Yes,Yes,Fiber optic,No,No internet service,No,Yes,Yes,No,Month-to-month,No,Mailed check,118.96,6593.25,No
+TEL00143,Female,0,Yes,No,72,Yes,Yes,DSL,No,Yes,No internet service,No,No internet service,No internet service,Month-to-month,No,Electronic check,25.74,1834.3,No
+TEL00144,Female,0,Yes,No,10,Yes,No,No,No,No internet service,No internet service,Yes,Yes,No internet service,One year,Yes,Bank transfer (automatic),51.94,519.18,No
+TEL00145,Male,0,Yes,Yes,17,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,One year,No,Credit card (automatic),52.14,857.38,No
+TEL00146,Male,1,Yes,No,22,Yes,No,No,No,No,Yes,No,No,No,One year,No,Electronic check,57.94,1242.23,No
+TEL00147,Female,0,Yes,No,64,Yes,No phone service,No,Yes,Yes,No,No internet service,Yes,No,One year,Yes,Mailed check,88.48,5640.86,No
+TEL00148,Female,0,No,No,32,Yes,No,Fiber optic,Yes,Yes,No internet service,Yes,Yes,No internet service,Month-to-month,No,Mailed check,44.77,1408.38,No
+TEL00149,Male,0,No,No,20,Yes,No,No,Yes,Yes,No,No,No internet service,No internet service,Two year,No,Credit card (automatic),66.03,1310.24,No
+TEL00150,Female,0,No,No,23,Yes,No,DSL,No internet service,No,Yes,No,Yes,No,One year,No,Credit card (automatic),84.49,1918.8,No
+TEL00151,Male,0,Yes,No,43,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No internet service,Two year,Yes,Electronic check,52.23,2263.28,No
+TEL00152,Female,1,Yes,No,28,Yes,No,DSL,No,No,Yes,No,No,No,One year,No,Mailed check,114.88,3197.07,No
+TEL00153,Male,0,Yes,No,10,Yes,No,Fiber optic,No,No internet service,Yes,No internet service,No,Yes,Month-to-month,No,Credit card (automatic),117.97,1157.35,No
+TEL00154,Female,0,Yes,No,59,Yes,No,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,31.97,1876.41,No
+TEL00155,Female,1,No,No,30,Yes,No,DSL,No internet service,Yes,Yes,No internet service,Yes,No,Month-to-month,No,Credit card (automatic),54.38,1656.22,No
+TEL00156,Male,0,Yes,No,18,Yes,No,DSL,No internet service,Yes,No,No,No internet service,No,Month-to-month,No,Electronic check,40.8,739.77,No
+TEL00157,Female,1,Yes,No,53,No,No,DSL,No internet service,Yes,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),38.68,2047.55,No
+TEL00158,Male,0,No,No,54,Yes,No,Fiber optic,No internet service,No,Yes,No internet service,Yes,No,Month-to-month,No,Credit card (automatic),69.1,3695.57,No
+TEL00159,Male,0,Yes,Yes,11,Yes,No,Fiber optic,Yes,No,No,Yes,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),76.38,811.61,Yes
+TEL00160,Male,0,Yes,Yes,5,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),62.57,280.89,No
+TEL00161,Male,0,Yes,No,3,Yes,No,No,No,Yes,No,No,Yes,No,One year,Yes,Bank transfer (automatic),47.26,174.45,No
+TEL00162,Male,1,No,No,55,Yes,No phone service,No,No,No,Yes,No internet service,No internet service,No,One year,Yes,Electronic check,47.86,2645.56,No
+TEL00163,Female,0,No,No,45,Yes,No,DSL,Yes,Yes,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),119.21,5342.91,Yes
+TEL00164,Female,0,Yes,Yes,57,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,One year,No,Bank transfer (automatic),112.37,6390.98,Yes
+TEL00165,Female,0,No,No,45,Yes,Yes,Fiber optic,Yes,No internet service,Yes,No,No,No,Two year,No,Mailed check,27.59,1220.92,No
+TEL00166,Male,0,No,No,29,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,One year,Yes,Electronic check,85.66,2461.99,No
+TEL00167,Female,0,No,No,43,Yes,No,Fiber optic,Yes,No,Yes,No,No internet service,No internet service,One year,No,Bank transfer (automatic),65.69,2836.18,No
+TEL00168,Female,1,Yes,Yes,52,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),88.88,4614.57,No
+TEL00169,Female,0,Yes,No,29,Yes,No,DSL,No,No,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),79.7,2363.33,No
+TEL00170,Female,0,No,No,66,Yes,No,DSL,No,No,Yes,No internet service,Yes,Yes,One year,Yes,Electronic check,108.93,7220.64,No
+TEL00171,Female,0,Yes,No,65,No,No,Fiber optic,No internet service,No,Yes,No,No,No,Two year,Yes,Bank transfer (automatic),26.7,1768.24,No
+TEL00172,Female,0,No,No,58,Yes,No,Fiber optic,No internet service,No,Yes,No,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),54.96,3204.46,No
+TEL00173,Male,1,No,No,72,No,No,No,No,No,No internet service,No internet service,No internet service,No,Month-to-month,No,Credit card (automatic),118.55,8525.03,No
+TEL00174,Male,0,Yes,No,28,Yes,Yes,DSL,No,No,Yes,No,No internet service,Yes,Month-to-month,No,Credit card (automatic),38.23,1085.38,No
+TEL00175,Male,0,No,No,8,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,32.73,253.12,Yes
+TEL00176,Female,0,No,No,35,Yes,No,DSL,No,No,No,Yes,No internet service,No,Two year,Yes,Electronic check,92.9,3292.26,Yes
+TEL00177,Male,1,No,No,54,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic),97.74,5288.07,No
+TEL00178,Female,0,Yes,No,56,No,No,DSL,No,No internet service,No,Yes,Yes,No,Month-to-month,No,Mailed check,87.23,4891.44,No
+TEL00179,Male,0,No,No,28,Yes,No phone service,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,97.62,2736.54,No
+TEL00180,Male,0,No,No,21,Yes,No,Fiber optic,Yes,Yes,No,Yes,No internet service,No,Month-to-month,Yes,Electronic check,89.37,1920.28,Yes
+TEL00181,Male,0,No,No,32,Yes,No,Fiber optic,No,Yes,No internet service,No,Yes,No,Month-to-month,Yes,Electronic check,33.58,1038.72,No
+TEL00182,Female,0,No,No,58,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,80.82,4733.52,No
+TEL00183,Female,0,No,Yes,4,Yes,No,DSL,No,No,Yes,Yes,No internet service,Yes,Two year,No,Bank transfer (automatic),97.69,386.11,No
+TEL00184,Male,0,Yes,No,23,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,One year,Yes,Electronic check,106.55,2415.5,No
+TEL00185,Female,0,Yes,Yes,16,No,No,DSL,Yes,No,No internet service,No internet service,No,No,Month-to-month,Yes,Electronic check,44.62,695.11,No
+TEL00186,Female,0,Yes,No,58,Yes,Yes,No,No,No,No,Yes,No,No,One year,Yes,Mailed check,32.74,1857.65,No
+TEL00187,Female,0,No,Yes,34,Yes,No,DSL,No internet service,Yes,No,No,No,Yes,One year,Yes,Credit card (automatic),98.11,3352.08,No
+TEL00188,Female,1,No,No,6,Yes,Yes,Fiber optic,No internet service,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),45.65,247.94,No
+TEL00189,Female,0,No,Yes,19,Yes,No,No,Yes,No,No,No,Yes,No,One year,Yes,Mailed check,23.19,444.83,No
+TEL00190,Female,0,Yes,No,3,Yes,No,Fiber optic,No,No,Yes,No,No internet service,Yes,One year,No,Electronic check,102.52,335.92,No
+TEL00191,Male,0,No,No,34,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Two year,Yes,Electronic check,70.6,2383.6,No
+TEL00192,Male,1,No,No,72,Yes,No,Fiber optic,No internet service,Yes,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),52.66,3784.82,No
+TEL00193,Male,0,Yes,No,41,Yes,Yes,DSL,Yes,Yes,No,No internet service,No internet service,Yes,Month-to-month,Yes,Mailed check,21.14,834.16,No
+TEL00194,Female,0,No,No,63,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,23.53,1472.68,Yes
+TEL00195,Male,1,No,No,54,Yes,Yes,No,No,Yes,No,No,No internet service,No,Month-to-month,No,Credit card (automatic),99.26,5424.39,No
+TEL00196,Female,0,No,Yes,64,Yes,Yes,No,Yes,No internet service,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),68.97,4433.53,No
+TEL00197,Female,0,Yes,No,22,Yes,No phone service,Fiber optic,Yes,Yes,No internet service,Yes,No internet service,No internet service,Two year,Yes,Mailed check,34.97,762.72,No
+TEL00198,Female,0,No,Yes,69,Yes,No phone service,DSL,Yes,Yes,No internet service,No,Yes,No,Month-to-month,No,Mailed check,55.85,3838.36,No
+TEL00199,Female,0,No,No,17,Yes,No,Fiber optic,No,No internet service,No,No,Yes,No internet service,Month-to-month,No,Electronic check,36.53,619.94,Yes
+TEL00200,Male,0,No,No,31,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Two year,No,Credit card (automatic),31.29,973.24,No
+TEL00201,Female,0,No,No,49,Yes,No,DSL,No,No,Yes,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),47.63,2323.39,No
+TEL00202,Male,0,No,No,20,Yes,No,DSL,Yes,No,No internet service,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,74.95,1512.25,No
+TEL00203,Female,0,Yes,No,19,Yes,No,DSL,No internet service,No internet service,No,No,No,Yes,One year,Yes,Bank transfer (automatic),41.0,755.16,No
+TEL00204,Male,1,No,No,9,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,No,Electronic check,54.37,465.37,Yes
+TEL00205,Female,0,Yes,No,0,Yes,No,DSL,No internet service,Yes,No,Yes,Yes,No,Month-to-month,No,Mailed check,67.79,9.25,No
+TEL00206,Female,0,No,No,36,Yes,No phone service,DSL,Yes,No internet service,No,No,No,No,One year,Yes,Bank transfer (automatic),62.0,2202.78,No
+TEL00207,Male,0,Yes,No,72,Yes,Yes,DSL,No internet service,No,No internet service,No,No internet service,No,Month-to-month,Yes,Electronic check,32.86,2384.15,No
+TEL00208,Male,0,Yes,Yes,16,Yes,No,No,No internet service,No internet service,No internet service,Yes,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),23.89,381.88,No
+TEL00209,Female,0,No,Yes,32,Yes,Yes,DSL,No internet service,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,23.55,707.9,Yes
+TEL00210,Male,0,Yes,No,68,Yes,Yes,DSL,No internet service,No internet service,No,No,No internet service,No internet service,Two year,No,Bank transfer (automatic),55.02,3744.1,No
+TEL00211,Female,1,No,No,56,Yes,No,Fiber optic,No,Yes,No internet service,Yes,Yes,No internet service,Month-to-month,Yes,Mailed check,91.88,5103.15,No
+TEL00212,Male,0,Yes,Yes,0,Yes,Yes,DSL,No,No,No,No,No,No internet service,One year,No,Electronic check,33.13,17.33,No
+TEL00213,Male,0,No,Yes,36,Yes,No phone service,No,No,No internet service,No,No,No,No,Month-to-month,No,Credit card (automatic),98.7,3546.98,Yes
+TEL00214,Female,1,No,Yes,10,Yes,No,No,No,Yes,No,No,No,No,One year,No,Mailed check,91.57,961.98,No
+TEL00215,Male,0,Yes,No,18,Yes,Yes,Fiber optic,No internet service,Yes,No,No,No,No internet service,Month-to-month,No,Credit card (automatic),20.39,393.8,Yes
+TEL00216,Female,0,No,Yes,17,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),22.67,358.87,No
+TEL00217,Female,0,Yes,No,44,Yes,No,Fiber optic,No,No internet service,No,No internet service,Yes,Yes,Month-to-month,No,Electronic check,39.5,1687.48,No
+TEL00218,Female,0,No,No,14,Yes,No,DSL,No internet service,Yes,No internet service,No internet service,Yes,No,One year,No,Bank transfer (automatic),25.61,339.66,No
+TEL00219,Female,0,No,Yes,18,No,No,DSL,Yes,No internet service,No internet service,No,No,Yes,Month-to-month,Yes,Mailed check,73.13,1285.81,No
+TEL00220,Male,1,No,No,16,Yes,No,DSL,Yes,Yes,No,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),23.96,429.0,No
+TEL00221,Female,0,Yes,No,26,Yes,No,DSL,Yes,No,Yes,No internet service,No,No,Month-to-month,Yes,Bank transfer (automatic),100.26,2606.5,No
+TEL00222,Female,0,Yes,No,47,Yes,Yes,Fiber optic,No,Yes,No,No internet service,No,No,Month-to-month,Yes,Mailed check,69.3,3280.44,No
+TEL00223,Male,0,No,No,29,Yes,Yes,DSL,No internet service,No internet service,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),92.8,2684.07,No
+TEL00224,Female,1,No,No,23,Yes,Yes,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,95.07,2182.12,Yes
+TEL00225,Male,0,No,Yes,37,Yes,No,Fiber optic,No,No,No internet service,No,No,Yes,Month-to-month,No,Credit card (automatic),70.68,2614.34,No
+TEL00226,Female,0,Yes,No,44,Yes,Yes,Fiber optic,No,Yes,Yes,No internet service,No,No,Month-to-month,Yes,Credit card (automatic),112.54,4979.42,Yes
+TEL00227,Male,0,Yes,No,1,Yes,No,DSL,No,No internet service,Yes,No internet service,No,No,Month-to-month,Yes,Electronic check,119.02,126.81,Yes
+TEL00228,Male,0,No,Yes,64,Yes,No,DSL,No,No,No internet service,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),55.92,3552.45,No
+TEL00229,Male,0,Yes,No,66,Yes,No,DSL,No internet service,Yes,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),32.59,2191.5,No
+TEL00230,Female,0,Yes,No,43,Yes,No,DSL,Yes,Yes,No,No internet service,Yes,No,Month-to-month,No,Electronic check,56.32,2414.44,No
+TEL00231,Female,0,No,Yes,41,No,No phone service,No,Yes,No,Yes,Yes,No,No,Two year,Yes,Bank transfer (automatic),42.34,1724.55,No
+TEL00232,Male,0,Yes,Yes,50,Yes,No phone service,No,No,No,No,No,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),73.1,3584.26,Yes
+TEL00233,Female,0,No,No,32,Yes,Yes,Fiber optic,No,No internet service,No,No,Yes,No internet service,Two year,Yes,Electronic check,57.84,1866.74,No
+TEL00234,Male,0,Yes,No,26,Yes,No,Fiber optic,No,No,No,No,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),68.04,1771.57,No
+TEL00235,Female,0,No,Yes,25,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),96.32,2410.5,No
+TEL00236,Male,0,No,No,11,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Mailed check,47.4,511.33,No
+TEL00237,Male,0,No,Yes,61,Yes,No,DSL,No internet service,No,No,Yes,No,No internet service,Month-to-month,Yes,Electronic check,73.75,4484.37,Yes
+TEL00238,Female,0,Yes,No,23,Yes,Yes,DSL,Yes,Yes,No,No internet service,Yes,No internet service,One year,No,Mailed check,53.52,1221.72,No
+TEL00239,Female,0,No,No,20,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Mailed check,98.5,1981.58,No
+TEL00240,Male,0,No,No,70,Yes,No,Fiber optic,No,Yes,No,No,No internet service,No,One year,No,Bank transfer (automatic),83.95,5892.48,No
+TEL00241,Female,0,Yes,Yes,36,Yes,No,DSL,Yes,No,Yes,Yes,No,No,One year,Yes,Mailed check,20.85,744.82,No
+TEL00242,Male,0,Yes,No,45,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,86.01,3894.17,No
+TEL00243,Female,1,Yes,Yes,17,Yes,Yes,DSL,No,No,No internet service,Yes,No internet service,No internet service,Month-to-month,No,Credit card (automatic),37.02,627.37,No
+TEL00244,Male,0,No,No,20,Yes,Yes,DSL,No,Yes,No,No,Yes,No internet service,Two year,No,Bank transfer (automatic),92.45,1836.39,No
+TEL00245,Male,0,No,No,53,Yes,No,Fiber optic,Yes,No,No,No,No,No internet service,Month-to-month,Yes,Credit card (automatic),76.73,4071.65,No
+TEL00246,Female,0,No,No,32,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),60.15,1890.82,No
+TEL00247,Male,0,No,Yes,10,Yes,Yes,Fiber optic,Yes,No,No internet service,No internet service,No,No,Two year,No,Credit card (automatic),89.41,899.92,No
+TEL00248,Female,0,No,Yes,60,Yes,Yes,DSL,Yes,Yes,No,Yes,No internet service,No internet service,Two year,Yes,Electronic check,105.66,6301.05,No
+TEL00249,Male,0,Yes,No,29,Yes,No,DSL,Yes,Yes,No,No,Yes,No,One year,No,Credit card (automatic),97.87,2812.54,No
+TEL00250,Female,1,Yes,Yes,48,Yes,No,No,Yes,Yes,No internet service,Yes,No internet service,No,Month-to-month,No,Credit card (automatic),74.54,3527.45,No
+TEL00251,Female,0,No,Yes,24,Yes,No,Fiber optic,No,No,Yes,No internet service,No,No,Two year,Yes,Electronic check,92.27,2210.1,Yes
+TEL00252,Female,0,Yes,No,40,Yes,No,DSL,No internet service,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,61.39,2495.84,No
+TEL00253,Female,0,No,No,56,Yes,No,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,No,Mailed check,98.9,5535.47,No
+TEL00254,Female,0,No,Yes,64,Yes,No,No,No,No,No internet service,No,No,No internet service,Month-to-month,No,Mailed check,102.91,6602.33,No
+TEL00255,Male,0,Yes,No,15,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Two year,Yes,Credit card (automatic),33.73,564.76,No
+TEL00256,Female,0,No,No,49,Yes,Yes,No,No,No,Yes,No internet service,Yes,Yes,Two year,Yes,Bank transfer (automatic),43.8,2156.3,No
+TEL00257,Male,0,Yes,No,66,Yes,No phone service,Fiber optic,No,No,No internet service,Yes,No,No,One year,Yes,Electronic check,47.0,3082.87,No
+TEL00258,Female,1,No,No,46,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),36.61,1668.37,No
+TEL00259,Female,0,No,No,10,No,No,Fiber optic,No,No,No,No internet service,No internet service,Yes,Month-to-month,No,Credit card (automatic),59.25,592.52,No
+TEL00260,Male,0,No,No,13,Yes,Yes,DSL,Yes,No,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Mailed check,39.3,495.08,Yes
+TEL00261,Male,0,Yes,No,14,No,Yes,Fiber optic,No,No,Yes,No,No,No,Two year,No,Credit card (automatic),79.55,1099.75,No
+TEL00262,Female,0,Yes,No,7,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),30.16,235.75,Yes
+TEL00263,Female,0,Yes,Yes,55,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),46.99,2610.1,No
+TEL00264,Male,0,Yes,No,70,Yes,No,No,No,Yes,No internet service,No,No internet service,No,One year,Yes,Credit card (automatic),86.55,6017.33,No
+TEL00265,Male,1,Yes,Yes,37,Yes,No,Fiber optic,No,No,Yes,No internet service,No internet service,No,Month-to-month,Yes,Electronic check,59.85,2194.0,Yes
+TEL00266,Male,0,Yes,No,43,Yes,No phone service,DSL,Yes,Yes,No,No internet service,Yes,No,Two year,Yes,Credit card (automatic),62.15,2660.85,No
+TEL00267,Female,0,No,No,56,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,99.79,5603.22,No
+TEL00268,Female,0,Yes,No,30,Yes,No,No,No,No,No,No,No,No,Two year,No,Credit card (automatic),118.45,3582.08,No
+TEL00269,Male,0,Yes,No,34,Yes,Yes,No,No,No internet service,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),76.51,2668.89,No
+TEL00270,Male,0,No,No,42,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,27.91,1160.58,No
+TEL00271,Female,0,No,Yes,22,No,No phone service,No,Yes,No,Yes,No internet service,Yes,No,Month-to-month,No,Electronic check,30.29,655.99,Yes
+TEL00272,Female,0,No,No,4,Yes,No,No,Yes,No,No,No,No internet service,No,Month-to-month,No,Mailed check,116.85,482.11,No
+TEL00273,Female,0,No,No,41,Yes,Yes,No,No,No internet service,Yes,Yes,No,No,One year,Yes,Mailed check,87.92,3587.66,No
+TEL00274,Male,1,No,Yes,60,Yes,Yes,No,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),95.25,5711.48,No
+TEL00275,Female,0,No,No,5,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,87.58,427.52,Yes
+TEL00276,Female,1,No,No,15,Yes,Yes,Fiber optic,No,Yes,No,Yes,No internet service,No,One year,No,Electronic check,37.96,503.86,No
+TEL00277,Female,0,No,No,19,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,64.84,1235.04,Yes
+TEL00278,Male,0,Yes,No,58,Yes,No,Fiber optic,No,Yes,Yes,No,No internet service,No internet service,One year,No,Credit card (automatic),99.81,5784.42,No
+TEL00279,Female,0,Yes,Yes,36,Yes,Yes,DSL,No,No internet service,Yes,No,No internet service,No,One year,No,Mailed check,106.64,3870.82,No
+TEL00280,Female,1,Yes,Yes,39,Yes,Yes,Fiber optic,No,No internet service,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,43.73,1705.61,No
+TEL00281,Female,0,Yes,Yes,47,Yes,Yes,No,Yes,No internet service,No,No,Yes,No,One year,No,Electronic check,79.6,3709.83,No
+TEL00282,Female,1,No,Yes,20,Yes,No phone service,DSL,No internet service,Yes,No internet service,Yes,Yes,No,Month-to-month,Yes,Mailed check,35.71,707.75,No
+TEL00283,Male,0,Yes,No,52,Yes,Yes,No,No internet service,No,Yes,No internet service,No,No internet service,Month-to-month,Yes,Mailed check,115.83,5970.88,No
+TEL00284,Female,0,Yes,No,2,Yes,No,Fiber optic,No,No,No,Yes,No,No internet service,Month-to-month,Yes,Mailed check,45.22,60.17,No
+TEL00285,Female,1,Yes,Yes,8,Yes,Yes,DSL,No internet service,Yes,No,No internet service,Yes,No internet service,Two year,No,Mailed check,92.66,757.17,No
+TEL00286,Male,0,No,No,59,Yes,No,DSL,No internet service,Yes,No,Yes,No internet service,No,One year,No,Mailed check,43.11,2537.31,No
+TEL00287,Female,0,Yes,No,48,No,Yes,Fiber optic,No,Yes,No,Yes,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),81.61,3940.34,No
+TEL00288,Male,0,No,No,12,Yes,Yes,Fiber optic,No,No,No internet service,No,No,No,Two year,Yes,Mailed check,85.93,981.99,No
+TEL00289,Male,0,No,No,32,No,No,DSL,No,No internet service,No,No,No,No internet service,Month-to-month,Yes,Credit card (automatic),52.84,1684.82,No
+TEL00290,Female,0,Yes,No,3,Yes,No,Fiber optic,Yes,No internet service,No internet service,No internet service,No,Yes,Two year,Yes,Bank transfer (automatic),101.88,293.75,Yes
+TEL00291,Male,0,No,No,49,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No internet service,One year,Yes,Bank transfer (automatic),108.54,5342.36,No
+TEL00292,Female,0,Yes,Yes,55,Yes,Yes,Fiber optic,No,No,No internet service,No,No,No,Two year,Yes,Bank transfer (automatic),105.51,5819.87,No
+TEL00293,Male,0,Yes,No,20,Yes,No phone service,No,No,Yes,No internet service,Yes,No,Yes,Two year,No,Credit card (automatic),53.08,1077.66,No
+TEL00294,Female,0,No,No,25,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No,Yes,No internet service,Two year,Yes,Mailed check,94.43,2399.29,No
+TEL00295,Male,0,No,No,17,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,No,Credit card (automatic),75.95,1281.95,No
+TEL00296,Male,0,Yes,No,28,Yes,No,Fiber optic,No,No,No internet service,No internet service,No,No internet service,Two year,No,Electronic check,79.26,2252.66,No
+TEL00297,Male,0,No,No,19,Yes,Yes,No,No,No,Yes,No,No,Yes,Two year,No,Electronic check,67.74,1260.95,No
+TEL00298,Female,0,Yes,No,18,Yes,No,DSL,Yes,No internet service,No,No,No,No,One year,Yes,Credit card (automatic),80.03,1413.52,No
+TEL00299,Female,0,No,No,31,Yes,No,DSL,No,No internet service,Yes,No internet service,No,No,Month-to-month,No,Credit card (automatic),33.57,1059.49,No
+TEL00300,Female,0,No,No,62,Yes,No,DSL,Yes,Yes,No,Yes,No internet service,Yes,Two year,No,Electronic check,60.88,3736.94,No
+TEL00301,Female,0,No,No,55,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),37.77,2091.67,No
+TEL00302,Male,0,No,No,21,Yes,No,Fiber optic,Yes,Yes,Yes,No internet service,Yes,No,Month-to-month,No,Bank transfer (automatic),48.01,1010.74,No
+TEL00303,Female,1,Yes,Yes,68,No,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,32.78,2255.84,No
+TEL00304,Male,0,No,No,15,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),41.25,617.26,Yes
+TEL00305,Male,0,No,Yes,66,Yes,Yes,DSL,No,Yes,No,No internet service,No internet service,Yes,One year,Yes,Bank transfer (automatic),98.19,6481.94,No
+TEL00306,Female,0,No,Yes,22,Yes,No,Fiber optic,No,Yes,No internet service,Yes,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),74.98,1662.29,Yes
+TEL00307,Female,0,Yes,No,39,Yes,Yes,No,Yes,Yes,No,No internet service,Yes,No internet service,One year,Yes,Bank transfer (automatic),22.36,855.47,No
+TEL00308,Male,0,Yes,No,14,Yes,Yes,DSL,No internet service,Yes,No,No,No,No,Two year,No,Credit card (automatic),98.85,1366.24,No
+TEL00309,Female,0,Yes,Yes,55,No,Yes,DSL,No,No internet service,No internet service,No,Yes,No,Month-to-month,Yes,Electronic check,110.95,6114.11,Yes
+TEL00310,Female,1,Yes,Yes,23,Yes,No,DSL,No internet service,Yes,No,Yes,No internet service,No,One year,Yes,Bank transfer (automatic),108.04,2484.19,No
+TEL00311,Male,0,Yes,Yes,63,Yes,Yes,Fiber optic,No,No,No,No,No internet service,Yes,Month-to-month,Yes,Mailed check,102.3,6434.72,No
+TEL00312,Male,0,Yes,No,6,Yes,No,DSL,Yes,No internet service,No,Yes,No,No internet service,Two year,Yes,Credit card (automatic),119.22,713.25,No
+TEL00313,Female,1,No,No,36,Yes,No,DSL,No internet service,No,Yes,Yes,No,Yes,Two year,Yes,Mailed check,78.64,2870.9,Yes
+TEL00314,Female,0,Yes,Yes,11,Yes,No,Fiber optic,No internet service,No,No,No,No,No,Month-to-month,No,Credit card (automatic),116.26,1267.78,Yes
+TEL00315,Female,0,No,Yes,64,Yes,Yes,DSL,No,No internet service,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),114.88,7340.52,No
+TEL00316,Male,1,No,No,30,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,51.32,1496.91,No
+TEL00317,Male,1,No,Yes,49,No,Yes,DSL,No,Yes,No,Yes,No internet service,No internet service,Month-to-month,No,Credit card (automatic),106.34,5209.6,No
+TEL00318,Male,0,Yes,No,64,Yes,No phone service,No,No,No,Yes,Yes,Yes,Yes,One year,No,Electronic check,99.25,6368.42,No
+TEL00319,Male,0,No,No,39,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,97.58,3826.52,No
+TEL00320,Male,0,No,No,4,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,One year,Yes,Mailed check,109.63,441.23,Yes
+TEL00321,Female,0,No,Yes,16,Yes,No,DSL,Yes,Yes,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),58.42,958.62,Yes
+TEL00322,Female,0,No,No,15,Yes,No,Fiber optic,Yes,No,Yes,Yes,No internet service,No,Month-to-month,Yes,Mailed check,60.01,918.43,No
+TEL00323,Male,0,No,Yes,66,Yes,No,No,Yes,No,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),84.01,5572.48,No
+TEL00324,Male,0,No,No,66,Yes,No,DSL,Yes,No internet service,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),93.78,6214.09,No
+TEL00325,Male,0,No,No,34,Yes,No,DSL,No,Yes,Yes,No,No internet service,Yes,One year,No,Electronic check,107.97,3710.23,No
+TEL00326,Female,0,Yes,No,64,Yes,No,DSL,No internet service,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,107.58,6880.88,No
+TEL00327,Female,0,No,No,17,Yes,No,Fiber optic,Yes,No internet service,Yes,No internet service,No internet service,No,Two year,No,Mailed check,92.13,1533.03,No
+TEL00328,Female,0,No,Yes,49,Yes,Yes,No,Yes,No,No,No,No internet service,No,One year,Yes,Electronic check,115.69,5685.4,No
+TEL00329,Female,1,No,No,28,Yes,No,Fiber optic,Yes,Yes,No internet service,No,No,Yes,Month-to-month,Yes,Credit card (automatic),37.86,1079.59,No
+TEL00330,Male,0,No,No,17,No,No,DSL,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,115.03,1994.76,No
+TEL00331,Male,0,Yes,Yes,18,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,26.42,507.59,Yes
+TEL00332,Female,0,No,No,30,No,No,Fiber optic,No,No,No internet service,No,No internet service,No internet service,Two year,No,Bank transfer (automatic),75.56,2315.44,No
+TEL00333,Female,0,Yes,No,24,Yes,Yes,DSL,No internet service,No,No,Yes,No,No internet service,Month-to-month,Yes,Credit card (automatic),29.02,711.98,No
+TEL00334,Male,0,Yes,No,15,Yes,No,DSL,No internet service,No internet service,No internet service,No,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),76.8,1157.72,No
+TEL00335,Female,0,Yes,No,24,Yes,Yes,Fiber optic,No internet service,Yes,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),59.01,1381.62,Yes
+TEL00336,Male,0,Yes,No,9,Yes,Yes,Fiber optic,No internet service,Yes,No,Yes,No internet service,Yes,Month-to-month,No,Credit card (automatic),28.16,261.14,No
+TEL00337,Male,0,Yes,No,70,Yes,No,Fiber optic,No,No,Yes,Yes,No,No internet service,Month-to-month,No,Credit card (automatic),84.81,5922.89,No
+TEL00338,Female,1,Yes,Yes,27,Yes,Yes,Fiber optic,No,No internet service,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,93.12,2519.53,No
+TEL00339,Female,0,No,No,7,Yes,Yes,No,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,37.42,263.3,Yes
+TEL00340,Male,0,No,Yes,42,Yes,Yes,DSL,No,No,No internet service,Yes,Yes,No,One year,No,Mailed check,89.44,3768.27,No
+TEL00341,Male,0,Yes,No,64,Yes,No,DSL,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),37.9,2423.17,No
+TEL00342,Female,0,No,No,26,Yes,No phone service,DSL,Yes,Yes,No internet service,Yes,No internet service,No,Two year,Yes,Credit card (automatic),33.74,900.62,No
+TEL00343,Male,0,Yes,No,61,Yes,No,No,Yes,No internet service,No,No,Yes,No internet service,Two year,No,Bank transfer (automatic),34.74,2051.06,No
+TEL00344,Male,0,No,Yes,44,Yes,Yes,Fiber optic,No,Yes,No,No internet service,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),79.91,3520.79,No
+TEL00345,Male,0,Yes,Yes,53,Yes,No,DSL,No,Yes,No internet service,No internet service,Yes,No,Month-to-month,Yes,Electronic check,97.88,5217.7,No
+TEL00346,Female,1,No,No,21,No,Yes,DSL,Yes,No,No internet service,No,No,No internet service,One year,Yes,Bank transfer (automatic),79.69,1720.24,No
+TEL00347,Male,0,Yes,Yes,2,Yes,No phone service,Fiber optic,No,No,No,No,No internet service,No,Two year,Yes,Electronic check,100.94,220.18,Yes
+TEL00348,Male,0,No,Yes,25,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),79.15,2020.87,Yes
+TEL00349,Female,0,Yes,No,67,Yes,Yes,Fiber optic,No,No,Yes,No internet service,No internet service,No,Month-to-month,Yes,Electronic check,99.73,6686.13,Yes
+TEL00350,Female,1,No,No,57,Yes,No,DSL,Yes,Yes,Yes,No,No internet service,Yes,One year,Yes,Electronic check,117.65,6706.12,No
+TEL00351,Male,0,Yes,No,57,Yes,Yes,No,Yes,No,No,Yes,No,Yes,One year,Yes,Credit card (automatic),59.1,3381.94,No
+TEL00352,Female,0,No,No,64,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Two year,Yes,Credit card (automatic),34.99,2239.28,No
+TEL00353,Female,1,No,No,27,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,No,Bank transfer (automatic),33.54,886.02,No
+TEL00354,Female,1,No,No,23,Yes,No,Fiber optic,No internet service,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),79.75,1821.37,Yes
+TEL00355,Male,0,No,No,67,Yes,No,No,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,74.71,4977.77,No
+TEL00356,Male,0,No,No,41,Yes,No,No,No internet service,No internet service,No,Yes,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),38.42,1588.43,Yes
+TEL00357,Female,0,Yes,No,21,No,No,Fiber optic,Yes,No internet service,No,No,No,No,Month-to-month,No,Bank transfer (automatic),108.21,2272.69,Yes
+TEL00358,Male,1,Yes,No,20,Yes,Yes,Fiber optic,No,No internet service,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),115.67,2304.39,No
+TEL00359,Female,0,Yes,No,64,Yes,No,Fiber optic,No internet service,Yes,No internet service,No,No internet service,No,Month-to-month,Yes,Mailed check,45.32,2886.31,No
+TEL00360,Male,0,Yes,No,3,Yes,No,No,Yes,Yes,No internet service,No internet service,Yes,No internet service,Month-to-month,No,Mailed check,40.69,134.7,No
+TEL00361,Male,0,No,No,4,Yes,Yes,Fiber optic,No,No internet service,No,No internet service,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),41.39,185.07,No
+TEL00362,Male,0,No,No,53,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,One year,No,Mailed check,58.74,3084.96,No
+TEL00363,Female,0,No,No,0,Yes,Yes,DSL,No,No,No internet service,No internet service,Yes,Yes,Month-to-month,No,Credit card (automatic),105.32,0.0,Yes
+TEL00364,Male,0,No,Yes,12,No,Yes,No,Yes,No internet service,No internet service,No,No,Yes,Month-to-month,No,Credit card (automatic),79.6,979.06,Yes
+TEL00365,Female,0,No,No,72,Yes,No,No,No,Yes,No internet service,Yes,Yes,No,Two year,Yes,Credit card (automatic),26.76,1892.34,No
+TEL00366,Male,1,No,Yes,31,Yes,No,No,No,Yes,No,No internet service,No,Yes,Month-to-month,Yes,Bank transfer (automatic),67.3,2099.99,Yes
+TEL00367,Female,1,No,No,53,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,29.03,1579.01,No
+TEL00368,Female,0,Yes,No,35,Yes,No phone service,Fiber optic,Yes,No,No,No internet service,No internet service,No,Month-to-month,No,Electronic check,60.62,2162.18,No
+TEL00369,Female,0,No,No,6,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,One year,No,Bank transfer (automatic),60.35,380.55,No
+TEL00370,Male,0,No,Yes,13,Yes,No,DSL,Yes,No,Yes,Yes,Yes,No internet service,One year,No,Mailed check,84.84,1120.64,Yes
+TEL00371,Female,0,Yes,No,55,Yes,Yes,DSL,No,No,No,Yes,Yes,No internet service,Two year,Yes,Electronic check,74.95,4178.55,No
+TEL00372,Male,0,Yes,No,6,Yes,Yes,No,No internet service,No,No,No,No,No,Month-to-month,No,Credit card (automatic),107.48,586.52,Yes
+TEL00373,Female,1,No,Yes,43,Yes,Yes,DSL,Yes,Yes,Yes,No internet service,Yes,Yes,Two year,Yes,Credit card (automatic),21.63,918.48,No
+TEL00374,Female,0,No,Yes,25,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Mailed check,97.4,2456.21,No
+TEL00375,Male,0,No,Yes,27,Yes,Yes,Fiber optic,No,No,No,Yes,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),22.27,592.86,No
+TEL00376,Female,1,No,Yes,69,Yes,No,Fiber optic,Yes,No internet service,No,No,No internet service,No internet service,Month-to-month,Yes,Mailed check,50.43,3510.66,No
+TEL00377,Male,0,Yes,Yes,44,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Mailed check,107.97,4749.7,No
+TEL00378,Male,0,Yes,No,44,Yes,Yes,Fiber optic,No,No internet service,No internet service,No,Yes,Yes,Two year,No,Bank transfer (automatic),89.04,3921.05,Yes
+TEL00379,Female,0,No,No,25,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,37.2,923.13,No
+TEL00380,Female,0,No,Yes,27,Yes,Yes,No,No internet service,No,No,Yes,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),69.08,1852.1,No
+TEL00381,Female,0,No,Yes,50,Yes,No,DSL,No,Yes,No,No,No,No,One year,Yes,Electronic check,92.19,4595.82,No
+TEL00382,Male,0,No,Yes,2,Yes,No phone service,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),113.73,234.24,No
+TEL00383,Male,1,Yes,No,17,Yes,No,Fiber optic,No internet service,No,No,Yes,No internet service,No,One year,No,Credit card (automatic),83.43,1398.95,No
+TEL00384,Female,0,No,No,43,Yes,No,DSL,No internet service,Yes,Yes,No,No,No,One year,Yes,Credit card (automatic),22.47,990.04,No
+TEL00385,Female,0,Yes,No,45,Yes,No,DSL,No internet service,Yes,No internet service,No,Yes,No,Month-to-month,Yes,Electronic check,69.97,3164.98,No
+TEL00386,Female,0,Yes,Yes,6,No,No,Fiber optic,Yes,No internet service,Yes,No,No,No,Two year,No,Electronic check,35.3,239.29,No
+TEL00387,Female,0,Yes,Yes,57,Yes,No phone service,DSL,No internet service,Yes,No internet service,Yes,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),24.78,1384.24,No
+TEL00388,Male,0,Yes,No,39,Yes,No phone service,DSL,No internet service,No internet service,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),79.85,3071.66,No
+TEL00389,Male,0,No,Yes,17,Yes,No,Fiber optic,No,No,Yes,No,No internet service,Yes,Two year,Yes,Credit card (automatic),97.69,1660.63,No
+TEL00390,Female,0,Yes,Yes,54,Yes,No,No,No,No internet service,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),23.61,1347.41,No
+TEL00391,Male,0,Yes,Yes,72,Yes,No,Fiber optic,No internet service,Yes,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Electronic check,98.36,7113.58,No
+TEL00392,Female,1,No,No,30,Yes,Yes,Fiber optic,No,No,No internet service,No,No internet service,Yes,One year,Yes,Bank transfer (automatic),90.64,2705.34,No
+TEL00393,Female,0,No,No,20,Yes,No,No,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),95.2,1914.61,Yes
+TEL00394,Male,0,Yes,No,21,Yes,No,Fiber optic,No,No internet service,No,No,No,No,Month-to-month,No,Bank transfer (automatic),44.47,952.06,No
+TEL00395,Male,0,Yes,No,43,Yes,No,Fiber optic,No,Yes,No,No,Yes,No internet service,One year,No,Credit card (automatic),59.36,2518.27,No
+TEL00396,Male,1,Yes,Yes,3,Yes,Yes,Fiber optic,No,Yes,No internet service,Yes,No,No,One year,No,Electronic check,31.98,130.18,No
+TEL00397,Female,0,No,No,35,Yes,Yes,DSL,Yes,No internet service,No,Yes,No,No,Two year,Yes,Mailed check,43.89,1531.96,No
+TEL00398,Female,0,Yes,Yes,1,Yes,Yes,DSL,Yes,Yes,No,No,No internet service,No internet service,Month-to-month,Yes,Mailed check,50.28,48.01,Yes
+TEL00399,Female,0,Yes,No,2,Yes,No,Fiber optic,No,No,No,No,No internet service,No internet service,One year,No,Credit card (automatic),51.94,104.47,No
+TEL00400,Female,0,Yes,No,31,Yes,No phone service,DSL,No,Yes,Yes,No internet service,No,Yes,Two year,No,Electronic check,37.5,1191.11,No
+TEL00401,Male,0,No,No,54,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Mailed check,38.87,2080.1,No
+TEL00402,Male,0,Yes,No,64,Yes,Yes,DSL,No internet service,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,110.15,7006.93,No
+TEL00403,Female,0,No,Yes,6,Yes,Yes,Fiber optic,No,No,No internet service,Yes,No,No internet service,Month-to-month,Yes,Electronic check,98.39,598.41,Yes
+TEL00404,Male,0,Yes,No,17,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),54.45,874.56,No
+TEL00405,Female,1,No,No,30,Yes,No,Fiber optic,Yes,No,No,No internet service,Yes,Yes,Month-to-month,Yes,Credit card (automatic),114.76,3435.27,Yes
+TEL00406,Male,0,Yes,No,41,Yes,No,Fiber optic,No,No,No,Yes,No internet service,No,One year,Yes,Mailed check,43.89,1829.16,No
+TEL00407,Female,0,Yes,No,72,No,Yes,Fiber optic,No internet service,No internet service,No,No internet service,Yes,No,Two year,No,Bank transfer (automatic),60.68,4383.44,No
+TEL00408,Female,0,Yes,Yes,49,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),101.35,4992.21,No
+TEL00409,Male,0,No,No,39,Yes,No,DSL,No internet service,Yes,No internet service,No,No internet service,No,One year,Yes,Credit card (automatic),64.29,2522.82,No
+TEL00410,Female,0,No,No,4,Yes,No,No,No internet service,Yes,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,43.46,234.1,No
+TEL00411,Female,0,Yes,No,5,Yes,Yes,DSL,No,No,No,No,No,No internet service,Month-to-month,No,Credit card (automatic),56.85,269.54,Yes
+TEL00412,Female,1,Yes,Yes,11,Yes,No phone service,Fiber optic,No,Yes,No internet service,Yes,Yes,Yes,One year,No,Mailed check,70.07,780.72,No
+TEL00413,Female,1,No,No,48,Yes,No,DSL,No,No,No,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),82.06,3927.93,No
+TEL00414,Female,1,No,No,24,Yes,No phone service,DSL,No,No,Yes,No internet service,No,No,Two year,Yes,Mailed check,60.56,1477.36,Yes
+TEL00415,Female,1,Yes,No,17,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),63.13,1071.67,Yes
+TEL00416,Male,1,Yes,Yes,48,Yes,No,Fiber optic,Yes,No internet service,Yes,Yes,No,No internet service,Month-to-month,No,Mailed check,46.39,2269.69,No
+TEL00417,Male,0,No,Yes,59,Yes,No phone service,DSL,Yes,No,Yes,No,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),73.53,4325.0,No
+TEL00418,Female,0,No,No,32,Yes,No phone service,No,No,No,No,No,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),41.95,1377.58,No
+TEL00419,Female,0,No,Yes,64,Yes,No phone service,DSL,Yes,Yes,No internet service,Yes,Yes,No internet service,Two year,Yes,Mailed check,106.75,6846.83,No
+TEL00420,Male,0,No,No,53,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,One year,Yes,Credit card (automatic),94.74,5020.41,No
+TEL00421,Male,0,No,No,52,Yes,No,Fiber optic,No,Yes,No internet service,No internet service,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),61.03,3187.12,No
+TEL00422,Male,1,Yes,Yes,63,Yes,Yes,Fiber optic,No,No internet service,No,No,No,Yes,Month-to-month,Yes,Mailed check,94.72,5973.89,No
+TEL00423,Male,0,Yes,Yes,13,Yes,Yes,Fiber optic,No internet service,No,No internet service,No,No,No internet service,One year,Yes,Electronic check,20.7,278.0,No
+TEL00424,Male,0,Yes,No,55,Yes,No phone service,DSL,No,Yes,No,No,Yes,No internet service,Two year,Yes,Credit card (automatic),54.45,2989.58,No
+TEL00425,Female,0,Yes,Yes,69,Yes,Yes,No,Yes,Yes,No internet service,No,No,No internet service,Month-to-month,No,Credit card (automatic),64.03,4400.53,No
+TEL00426,Female,0,Yes,No,72,Yes,No,Fiber optic,No internet service,No,No internet service,Yes,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),66.98,4814.18,No
+TEL00427,Male,0,Yes,No,42,Yes,No phone service,No,No internet service,No internet service,No internet service,No,No,No,Month-to-month,No,Credit card (automatic),94.87,3942.46,No
+TEL00428,Male,1,No,No,55,Yes,No phone service,No,No,Yes,No,No,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),116.28,6416.45,Yes
+TEL00429,Female,0,Yes,No,64,Yes,No phone service,No,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,58.0,3681.12,No
+TEL00430,Male,0,Yes,No,62,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,No,Electronic check,55.06,3408.28,No
+TEL00431,Female,0,No,No,65,Yes,No,Fiber optic,No,No internet service,No,No internet service,Yes,No,Month-to-month,No,Electronic check,81.05,5284.45,No
+TEL00432,Male,0,No,Yes,60,No,No phone service,Fiber optic,Yes,No internet service,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check,48.13,2908.78,No
+TEL00433,Male,0,No,No,27,Yes,Yes,Fiber optic,No,Yes,No internet service,Yes,No,No internet service,Month-to-month,No,Bank transfer (automatic),34.14,877.41,No
+TEL00434,Female,0,No,No,53,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Two year,Yes,Credit card (automatic),116.15,6153.65,No
+TEL00435,Female,0,No,No,29,Yes,No phone service,Fiber optic,No,No,No internet service,Yes,No,Yes,One year,Yes,Electronic check,100.95,2939.04,No
+TEL00436,Female,0,Yes,No,58,Yes,No,DSL,Yes,No,No,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),115.85,6720.6,No
+TEL00437,Male,1,Yes,No,59,Yes,No,No,Yes,No,No internet service,No,Yes,No,Month-to-month,Yes,Electronic check,41.78,2498.62,No
+TEL00438,Male,0,No,Yes,68,Yes,Yes,DSL,Yes,No,No internet service,No,No internet service,No,Month-to-month,Yes,Mailed check,21.78,1460.49,No
+TEL00439,Female,1,Yes,Yes,42,Yes,No,No,No,No,No,No,No,No,Two year,Yes,Credit card (automatic),63.73,2625.43,No
+TEL00440,Female,0,Yes,Yes,34,Yes,No phone service,DSL,Yes,Yes,No,No,Yes,No,One year,No,Credit card (automatic),113.36,3874.5,No
+TEL00441,Male,0,Yes,No,12,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),33.83,392.53,No
+TEL00442,Female,1,Yes,Yes,46,Yes,Yes,No,Yes,No,No internet service,No internet service,No,No,Two year,No,Mailed check,31.72,1415.16,Yes
+TEL00443,Female,0,Yes,No,41,Yes,No,No,No,Yes,No internet service,No,Yes,No,Two year,No,Credit card (automatic),26.9,1098.94,No
+TEL00444,Female,0,Yes,Yes,37,No,No,Fiber optic,Yes,No,Yes,No,No,No internet service,Two year,Yes,Credit card (automatic),96.5,3601.26,No
+TEL00445,Male,0,No,Yes,49,Yes,No phone service,No,No internet service,No internet service,Yes,No,No,No internet service,Month-to-month,Yes,Mailed check,98.59,4799.33,No
+TEL00446,Male,0,No,No,62,Yes,Yes,DSL,Yes,No internet service,No,No internet service,No,Yes,Month-to-month,No,Mailed check,89.54,5609.88,No
+TEL00447,Female,0,Yes,No,10,Yes,No,No,Yes,Yes,Yes,Yes,No,No internet service,One year,No,Electronic check,25.33,232.35,No
+TEL00448,Male,1,No,No,31,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No,No,Yes,Month-to-month,Yes,Credit card (automatic),92.33,2864.41,No
+TEL00449,Male,1,Yes,No,52,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,One year,Yes,Electronic check,64.86,3342.24,No
+TEL00450,Female,0,No,No,59,Yes,Yes,Fiber optic,No,No,No internet service,No,No internet service,No,One year,Yes,Mailed check,35.79,2112.65,No
+TEL00451,Male,0,No,Yes,56,Yes,No,DSL,Yes,Yes,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Mailed check,49.51,2769.22,No
+TEL00452,Male,0,Yes,No,58,No,No,Fiber optic,No internet service,No internet service,No internet service,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,70.11,4029.14,Yes
+TEL00453,Female,0,No,Yes,62,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),52.97,3354.79,No
+TEL00454,Female,0,No,No,70,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),116.97,8175.52,No
+TEL00455,Male,1,No,No,44,Yes,Yes,No,No,No,No internet service,No internet service,No,Yes,One year,No,Electronic check,67.47,2956.32,No
+TEL00456,Male,1,No,No,18,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Electronic check,57.22,1054.19,No
+TEL00457,Female,0,No,Yes,41,Yes,No,DSL,Yes,No,No internet service,No internet service,Yes,No,Month-to-month,No,Electronic check,87.32,3625.48,No
+TEL00458,Male,0,Yes,Yes,51,Yes,Yes,Fiber optic,Yes,No,No,No internet service,Yes,No,One year,No,Credit card (automatic),85.05,4365.71,No
+TEL00459,Male,0,No,Yes,7,Yes,Yes,DSL,Yes,No internet service,Yes,No internet service,No,Yes,Month-to-month,Yes,Mailed check,20.24,111.65,Yes
+TEL00460,Female,0,No,No,55,Yes,No phone service,DSL,Yes,Yes,No internet service,Yes,No,No,One year,No,Bank transfer (automatic),81.85,4507.1,No
+TEL00461,Male,0,No,No,39,Yes,Yes,Fiber optic,No internet service,No,No internet service,No,Yes,No,Month-to-month,Yes,Electronic check,44.38,1683.79,No
+TEL00462,Female,0,Yes,No,68,Yes,No,DSL,No,Yes,Yes,No internet service,No,No,One year,Yes,Electronic check,57.52,3933.9,No
+TEL00463,Male,0,No,Yes,15,Yes,No,DSL,No internet service,No,No,No internet service,Yes,No,One year,Yes,Bank transfer (automatic),90.63,1318.57,Yes
+TEL00464,Female,0,Yes,No,66,No,No,Fiber optic,Yes,No,Yes,Yes,No internet service,Yes,Month-to-month,No,Electronic check,75.74,4978.76,No
+TEL00465,Female,1,No,Yes,32,Yes,No,DSL,No internet service,No,No,Yes,Yes,No,One year,No,Bank transfer (automatic),56.87,1819.76,No
+TEL00466,Male,0,Yes,No,41,Yes,Yes,No,No,Yes,No,Yes,No,No,Two year,Yes,Credit card (automatic),36.74,1517.47,No
+TEL00467,Female,1,No,No,48,Yes,No,Fiber optic,Yes,No internet service,No,No,No,Yes,Month-to-month,Yes,Mailed check,70.55,3379.88,Yes
+TEL00468,Male,0,No,Yes,42,Yes,No,DSL,No internet service,No,Yes,No internet service,No,Yes,One year,Yes,Bank transfer (automatic),51.94,2219.46,No
+TEL00469,Female,0,Yes,No,65,No,Yes,Fiber optic,Yes,No internet service,Yes,No,No internet service,No internet service,Two year,No,Credit card (automatic),111.29,7251.93,No
+TEL00470,Male,0,No,Yes,12,Yes,No,DSL,No,No,No,Yes,Yes,No,Two year,Yes,Credit card (automatic),73.43,897.28,No
+TEL00471,Male,0,Yes,No,53,No,No,Fiber optic,No internet service,No internet service,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,106.6,5619.06,No
+TEL00472,Male,0,No,No,71,Yes,No phone service,DSL,No,No,No,No internet service,No,No,One year,No,Electronic check,59.02,4232.9,No
+TEL00473,Female,0,No,Yes,16,Yes,No,No,No,No,No,Yes,No,No,Two year,Yes,Credit card (automatic),102.74,1623.76,Yes
+TEL00474,Female,1,Yes,No,18,Yes,Yes,DSL,No,No,No,Yes,No,Yes,One year,Yes,Credit card (automatic),25.65,505.14,No
+TEL00475,Male,0,Yes,No,34,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,49.81,1744.09,No
+TEL00476,Male,0,Yes,No,52,Yes,No phone service,DSL,No internet service,No,Yes,No internet service,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),27.82,1459.46,No
+TEL00477,Male,0,Yes,No,70,Yes,No,DSL,Yes,No,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic),23.17,1647.7,No
+TEL00478,Female,0,No,No,58,Yes,Yes,Fiber optic,Yes,No,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),111.89,6412.55,No
+TEL00479,Male,0,No,No,57,Yes,No,Fiber optic,Yes,No,No internet service,Yes,No,No,Month-to-month,Yes,Credit card (automatic),91.69,5221.45,No
+TEL00480,Female,0,Yes,No,32,No,No,No,No internet service,No,No internet service,No internet service,Yes,No,Month-to-month,No,Mailed check,82.51,2667.87,No
+TEL00481,Female,1,No,No,47,Yes,Yes,DSL,No,No,No internet service,No,No,No,One year,Yes,Credit card (automatic),73.25,3465.86,No
+TEL00482,Male,0,Yes,Yes,15,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,76.96,1123.91,Yes
+TEL00483,Female,0,No,Yes,33,Yes,No,Fiber optic,No internet service,No,No internet service,Yes,No,Yes,Two year,Yes,Electronic check,83.87,2760.37,No
+TEL00484,Male,0,Yes,No,13,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,One year,No,Credit card (automatic),102.66,1271.17,No
+TEL00485,Female,0,No,Yes,1,Yes,No,No,No internet service,No internet service,No,No internet service,No,No internet service,Two year,Yes,Electronic check,79.69,90.01,No
+TEL00486,Female,1,No,Yes,62,Yes,Yes,No,Yes,Yes,No internet service,No,Yes,No,Two year,No,Credit card (automatic),94.86,5834.24,Yes
+TEL00487,Female,0,Yes,Yes,58,Yes,No phone service,No,No,Yes,No,No,No,No internet service,Month-to-month,Yes,Mailed check,48.1,2818.06,Yes
+TEL00488,Male,0,No,No,37,Yes,No,DSL,Yes,Yes,No,No internet service,Yes,Yes,One year,Yes,Mailed check,117.68,4383.73,No
+TEL00489,Male,0,No,Yes,1,Yes,No,Fiber optic,No internet service,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,23.19,11.33,No
+TEL00490,Male,0,Yes,No,6,Yes,Yes,Fiber optic,No internet service,No,Yes,No internet service,No,No,Two year,Yes,Credit card (automatic),58.66,364.99,No
+TEL00491,Male,0,Yes,No,8,Yes,Yes,DSL,No,No,No,Yes,No,No,Month-to-month,No,Mailed check,108.2,860.17,No
+TEL00492,Male,0,No,No,52,Yes,No,Fiber optic,Yes,Yes,No internet service,Yes,No internet service,No,One year,No,Electronic check,38.05,1984.65,No
+TEL00493,Male,0,Yes,No,14,No,No,DSL,Yes,No internet service,No,No internet service,Yes,No,Two year,No,Mailed check,34.13,449.14,No
+TEL00494,Male,0,Yes,No,18,Yes,No phone service,DSL,No,No,Yes,No internet service,No,Yes,Month-to-month,Yes,Electronic check,56.54,1033.28,No
+TEL00495,Female,1,Yes,No,62,Yes,No phone service,No,Yes,No,No,No,No internet service,Yes,Two year,No,Credit card (automatic),62.82,3853.81,No
+TEL00496,Female,0,No,No,63,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Electronic check,113.34,7094.67,No
+TEL00497,Female,0,Yes,No,55,Yes,Yes,No,No,Yes,No,No internet service,No internet service,Yes,Month-to-month,Yes,Mailed check,103.61,5695.5,No
+TEL00498,Female,0,Yes,Yes,22,Yes,No,DSL,No,Yes,No,No,No internet service,Yes,Month-to-month,Yes,Mailed check,66.41,1455.74,No
+TEL00499,Male,1,No,No,42,Yes,Yes,DSL,No internet service,No,No,Yes,No internet service,No internet service,Month-to-month,No,Electronic check,117.3,4933.41,No
+TEL00500,Female,0,No,Yes,14,Yes,No,DSL,No,No,No,No,No internet service,Yes,One year,Yes,Electronic check,84.23,1162.98,Yes
+TEL00501,Female,0,No,No,62,Yes,No,DSL,Yes,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),107.37,6704.08,No
+TEL00502,Male,0,Yes,No,6,Yes,No phone service,Fiber optic,No,Yes,No,No,No,No internet service,Month-to-month,No,Mailed check,44.61,271.68,No
+TEL00503,Male,0,No,Yes,54,Yes,Yes,DSL,Yes,Yes,No,No internet service,No internet service,No,One year,Yes,Electronic check,68.9,3726.42,No
+TEL00504,Male,0,No,No,37,Yes,Yes,Fiber optic,No,No,No,No,No internet service,Yes,Two year,Yes,Electronic check,22.97,854.82,No
+TEL00505,Female,0,Yes,Yes,55,Yes,No phone service,No,No,Yes,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic),20.89,1174.02,No
+TEL00506,Female,0,No,No,32,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),90.55,2912.0,No
+TEL00507,Male,1,No,No,11,Yes,No,DSL,Yes,Yes,No,No internet service,Yes,No,Two year,No,Bank transfer (automatic),31.83,361.18,No
+TEL00508,Female,0,Yes,Yes,54,Yes,No phone service,Fiber optic,No internet service,No,No,Yes,No internet service,No,Month-to-month,No,Credit card (automatic),74.78,4056.52,Yes
+TEL00509,Female,0,Yes,Yes,46,Yes,No,Fiber optic,No,No internet service,No internet service,No internet service,Yes,No internet service,One year,No,Electronic check,89.6,4075.98,No
+TEL00510,Female,0,No,No,33,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),23.22,721.59,No
+TEL00511,Male,0,Yes,Yes,27,Yes,No,DSL,No,Yes,No internet service,No,No,Yes,Two year,No,Credit card (automatic),64.87,1749.59,No
+TEL00512,Male,0,Yes,No,25,Yes,No,Fiber optic,No,No internet service,Yes,No internet service,Yes,No,Month-to-month,Yes,Electronic check,88.42,2205.56,No
+TEL00513,Male,0,Yes,No,35,Yes,No phone service,Fiber optic,Yes,No internet service,No,No,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),108.97,3828.45,Yes
+TEL00514,Male,1,Yes,No,19,Yes,Yes,DSL,No internet service,No,No internet service,No internet service,No,No,One year,No,Credit card (automatic),49.92,948.98,No
+TEL00515,Male,0,Yes,Yes,20,Yes,No,DSL,No internet service,Yes,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),117.42,2362.95,No
+TEL00516,Female,0,No,No,20,Yes,Yes,No,Yes,No,No internet service,No,Yes,Yes,Month-to-month,Yes,Electronic check,104.45,2057.86,Yes
+TEL00517,Male,0,Yes,No,0,Yes,No,DSL,Yes,No internet service,No internet service,No,No,No,One year,No,Bank transfer (automatic),85.06,0.0,No
+TEL00518,Female,1,Yes,Yes,67,Yes,No,DSL,No,No,Yes,No internet service,No,No internet service,One year,No,Credit card (automatic),59.19,3932.2,No
+TEL00519,Female,0,No,No,17,Yes,No,DSL,No,No,No internet service,Yes,No,Yes,Month-to-month,Yes,Electronic check,91.11,1558.54,Yes
+TEL00520,Male,0,Yes,Yes,12,Yes,No,Fiber optic,No,No,No internet service,Yes,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),101.62,1172.48,No
+TEL00521,Female,1,No,No,11,Yes,Yes,Fiber optic,No,No internet service,No,No,No internet service,No,Two year,Yes,Bank transfer (automatic),50.33,562.34,No
+TEL00522,Female,0,Yes,No,72,Yes,Yes,DSL,No,Yes,Yes,No internet service,No,Yes,Month-to-month,Yes,Mailed check,119.28,8551.44,No
+TEL00523,Female,1,Yes,No,34,Yes,Yes,Fiber optic,No,Yes,Yes,No internet service,No,No,Month-to-month,Yes,Electronic check,110.86,3759.65,No
+TEL00524,Male,0,Yes,No,23,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,No internet service,No,Yes,Month-to-month,Yes,Electronic check,68.55,1599.02,Yes
+TEL00525,Female,0,Yes,No,29,Yes,No,DSL,Yes,Yes,No internet service,No,No internet service,No,Month-to-month,Yes,Credit card (automatic),92.28,2681.8,No
+TEL00526,Female,0,Yes,Yes,6,Yes,Yes,No,No,No,No internet service,No,No,Yes,Two year,Yes,Credit card (automatic),72.4,393.26,Yes
+TEL00527,Male,1,No,Yes,22,Yes,Yes,DSL,No internet service,Yes,No,No internet service,No,No,Month-to-month,No,Mailed check,96.09,2097.17,Yes
+TEL00528,Female,0,Yes,No,18,Yes,No,DSL,No,Yes,Yes,No internet service,No internet service,Yes,Month-to-month,No,Credit card (automatic),102.7,1811.07,Yes
+TEL00529,Male,0,No,No,58,Yes,Yes,No,No,Yes,No,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),22.32,1252.19,No
+TEL00530,Male,0,No,No,4,Yes,Yes,No,No internet service,No,No,No internet service,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),27.91,114.58,No
+TEL00531,Male,0,Yes,No,31,Yes,No phone service,DSL,No,No,Yes,No internet service,No,No,Month-to-month,Yes,Bank transfer (automatic),53.65,1677.16,No
+TEL00532,Female,0,No,Yes,57,Yes,Yes,No,No,No,Yes,Yes,No,No,Two year,Yes,Credit card (automatic),111.76,6381.34,No
+TEL00533,Female,0,Yes,Yes,60,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No internet service,One year,Yes,Bank transfer (automatic),59.83,3604.87,No
+TEL00534,Female,1,Yes,Yes,37,Yes,No,DSL,No,No internet service,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Credit card (automatic),108.75,4023.45,Yes
+TEL00535,Male,0,Yes,No,16,Yes,Yes,No,No,No,No,No,No,No internet service,Month-to-month,Yes,Credit card (automatic),66.24,1053.01,No
+TEL00536,Female,0,No,No,24,Yes,Yes,Fiber optic,No,No internet service,No,Yes,No,No,Month-to-month,No,Electronic check,48.89,1146.53,No
+TEL00537,Female,0,No,No,16,Yes,Yes,DSL,Yes,No,No,No,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),110.06,1749.96,No
+TEL00538,Female,0,Yes,Yes,48,Yes,Yes,Fiber optic,No,Yes,No,No,No internet service,Yes,One year,No,Bank transfer (automatic),76.07,3618.33,No
+TEL00539,Male,0,No,Yes,21,Yes,No,Fiber optic,Yes,No,No internet service,No internet service,Yes,Yes,Month-to-month,Yes,Credit card (automatic),56.05,1155.92,Yes
+TEL00540,Female,0,No,No,46,Yes,No,DSL,No internet service,No internet service,No,No internet service,No internet service,Yes,One year,Yes,Mailed check,24.44,1126.46,No
+TEL00541,Male,0,Yes,No,47,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Credit card (automatic),31.09,1458.28,No
+TEL00542,Female,0,No,No,68,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,33.93,2383.86,No
+TEL00543,Female,0,No,No,27,No,No phone service,Fiber optic,No,No,No,Yes,Yes,No internet service,Two year,No,Mailed check,56.48,1491.32,No
+TEL00544,Female,0,No,No,70,Yes,Yes,Fiber optic,Yes,Yes,No,No internet service,No,Yes,Month-to-month,No,Electronic check,80.73,5647.97,No
+TEL00545,Male,0,No,No,29,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,50.76,1436.45,No
+TEL00546,Female,0,Yes,No,49,Yes,Yes,DSL,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Credit card (automatic),26.55,1291.26,No
+TEL00547,Female,0,Yes,No,48,No,No phone service,No,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),46.48,2222.36,No
+TEL00548,Male,0,No,No,59,Yes,Yes,Fiber optic,No internet service,No internet service,No,No,No,No,One year,Yes,Bank transfer (automatic),60.87,3612.45,No
+TEL00549,Male,1,Yes,No,34,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),119.23,4042.58,No
+TEL00550,Male,0,Yes,Yes,57,Yes,No,Fiber optic,No internet service,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,59.3,3375.32,No
+TEL00551,Male,0,No,No,25,Yes,Yes,DSL,Yes,No,No,No,Yes,No internet service,Two year,No,Bank transfer (automatic),28.92,712.24,No
+TEL00552,Female,0,Yes,Yes,35,Yes,No,DSL,No,No internet service,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,78.11,2698.82,No
+TEL00553,Male,0,Yes,No,36,Yes,No,Fiber optic,No internet service,No,No,No,Yes,No,Two year,Yes,Credit card (automatic),111.96,4014.26,No
+TEL00554,Female,0,No,No,51,Yes,No,DSL,No internet service,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,98.67,5022.62,No
+TEL00555,Male,0,Yes,No,45,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),103.62,4664.75,No
+TEL00556,Male,0,Yes,No,5,Yes,No,No,No,No,No,No,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),112.82,578.07,No
+TEL00557,Male,1,No,No,59,Yes,Yes,DSL,No internet service,No,No,Yes,No,No internet service,Two year,Yes,Credit card (automatic),83.65,4929.49,No
+TEL00558,Male,0,Yes,Yes,55,Yes,No phone service,DSL,No,No,Yes,No internet service,No,No,Month-to-month,Yes,Credit card (automatic),119.49,6565.65,Yes
+TEL00559,Male,0,Yes,Yes,7,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,Two year,No,Credit card (automatic),23.33,120.29,No
+TEL00560,Male,0,Yes,Yes,70,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,103.48,7257.09,No
+TEL00561,Male,1,No,No,48,No,No,No,Yes,No internet service,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),105.7,5056.2,No
+TEL00562,Female,0,Yes,No,6,Yes,No,Fiber optic,No,No internet service,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,111.67,688.7,Yes
+TEL00563,Female,0,No,Yes,35,Yes,No,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,67.82,2406.61,No
+TEL00564,Female,0,Yes,No,61,Yes,Yes,DSL,Yes,No,No,No,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),98.78,6020.88,No
+TEL00565,Male,0,Yes,No,20,Yes,No,No,Yes,No,No internet service,Yes,Yes,No,Month-to-month,Yes,Mailed check,39.51,764.62,No
+TEL00566,Female,1,No,No,68,Yes,Yes,DSL,No,No,No,No,Yes,Yes,One year,No,Mailed check,80.31,5460.66,No
+TEL00567,Female,0,No,No,30,Yes,Yes,Fiber optic,No,No,Yes,No,No internet service,No internet service,One year,Yes,Electronic check,55.86,1684.52,No
+TEL00568,Female,0,No,Yes,16,Yes,No,DSL,No,No,No,No internet service,Yes,No,Month-to-month,No,Bank transfer (automatic),79.62,1266.03,Yes
+TEL00569,Male,0,Yes,No,26,Yes,Yes,DSL,No,Yes,No,No,No,Yes,One year,No,Bank transfer (automatic),87.56,2262.46,No
+TEL00570,Male,0,No,No,38,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Two year,No,Electronic check,54.71,2093.07,No
+TEL00571,Male,1,No,Yes,50,Yes,Yes,DSL,No internet service,No,No internet service,No internet service,No,No internet service,One year,No,Bank transfer (automatic),41.62,2093.44,No
+TEL00572,Female,0,Yes,No,67,Yes,No,DSL,No,No,No,Yes,No internet service,No internet service,Month-to-month,No,Electronic check,52.17,3486.73,No
+TEL00573,Female,0,Yes,No,14,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,Yes,Electronic check,86.4,1168.25,No
+TEL00574,Female,1,No,No,70,Yes,Yes,No,No,Yes,Yes,No,No,No,One year,Yes,Mailed check,87.69,6149.71,No
+TEL00575,Female,1,Yes,No,38,Yes,No,DSL,No,No,No internet service,No,Yes,No internet service,Month-to-month,Yes,Mailed check,94.13,3557.76,Yes
+TEL00576,Female,0,No,No,9,Yes,No,DSL,No,No,No internet service,Yes,No,No internet service,One year,No,Credit card (automatic),32.65,299.21,No
+TEL00577,Male,0,No,No,67,Yes,No,No,No,No,No internet service,No,No,Yes,Month-to-month,No,Electronic check,101.85,6827.73,No
+TEL00578,Male,0,Yes,No,25,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,One year,Yes,Mailed check,88.81,2173.03,No
+TEL00579,Male,0,Yes,No,45,Yes,No,No,No,No internet service,No,No,Yes,No internet service,Two year,Yes,Bank transfer (automatic),23.05,1039.28,No
+TEL00580,Female,0,Yes,Yes,50,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Electronic check,53.56,2690.86,No
+TEL00581,Female,0,Yes,Yes,0,Yes,No,Fiber optic,Yes,No internet service,No,No,No internet service,No,Two year,Yes,Credit card (automatic),66.67,15.93,No
+TEL00582,Male,1,Yes,Yes,16,Yes,Yes,Fiber optic,Yes,Yes,No,No internet service,No internet service,No,One year,No,Bank transfer (automatic),56.06,899.89,No
+TEL00583,Female,1,No,No,50,Yes,Yes,DSL,No,No,No internet service,Yes,No internet service,No,One year,Yes,Credit card (automatic),31.74,1537.57,No
+TEL00584,Female,1,Yes,No,23,No,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),40.73,968.72,No
+TEL00585,Female,1,No,No,0,Yes,Yes,Fiber optic,No,Yes,No,No internet service,No,Yes,Month-to-month,Yes,Electronic check,22.46,10.28,No
+TEL00586,Male,0,Yes,No,1,Yes,No,No,Yes,Yes,Yes,No internet service,No internet service,No,Month-to-month,Yes,Mailed check,29.31,0.0,Yes
+TEL00587,Male,0,Yes,Yes,60,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),46.63,2778.11,No
+TEL00588,Female,0,Yes,No,11,No,No,DSL,Yes,No internet service,Yes,No,No,No internet service,Two year,No,Electronic check,102.0,1127.78,Yes
+TEL00589,Male,0,No,No,7,Yes,Yes,Fiber optic,No,No,No internet service,Yes,Yes,No,Two year,No,Mailed check,72.66,525.61,No
+TEL00590,Male,0,Yes,No,41,Yes,Yes,Fiber optic,No,No internet service,Yes,No internet service,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),62.45,2548.25,Yes
+TEL00591,Male,0,Yes,No,8,Yes,No,Fiber optic,Yes,No,No,No,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),86.22,710.4,Yes
+TEL00592,Male,0,No,No,47,Yes,No,Fiber optic,Yes,No,Yes,No,No internet service,No,One year,No,Mailed check,74.15,3440.23,No
+TEL00593,Female,0,No,No,39,Yes,No phone service,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),33.15,1266.79,No
+TEL00594,Male,0,Yes,No,47,Yes,No,DSL,No,No,Yes,No,No internet service,Yes,Two year,No,Bank transfer (automatic),42.26,1934.61,No
+TEL00595,Female,0,No,No,35,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Two year,No,Electronic check,42.25,1456.31,No
+TEL00596,Male,0,Yes,Yes,56,No,Yes,Fiber optic,No internet service,No internet service,No,No,Yes,No internet service,Month-to-month,No,Mailed check,80.0,4517.7,No
+TEL00597,Male,0,Yes,Yes,47,Yes,No phone service,No,No internet service,No internet service,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),66.16,3160.97,No
+TEL00598,Male,0,No,No,30,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,No,No,No internet service,Month-to-month,No,Electronic check,58.76,1768.66,No
+TEL00599,Male,1,Yes,Yes,1,Yes,Yes,Fiber optic,Yes,No,Yes,No internet service,No internet service,Yes,Month-to-month,Yes,Electronic check,75.66,59.7,Yes
+TEL00600,Male,0,Yes,Yes,19,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,117.01,2217.65,Yes
+TEL00601,Male,0,No,No,9,Yes,Yes,Fiber optic,Yes,No,No internet service,Yes,No,No,Month-to-month,No,Credit card (automatic),51.42,474.61,No
+TEL00602,Male,0,Yes,Yes,1,No,No,DSL,No internet service,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),72.02,32.95,No
+TEL00603,Male,0,No,No,19,No,Yes,No,No,No,No internet service,No,Yes,No internet service,Month-to-month,Yes,Electronic check,68.04,1278.45,No
+TEL00604,Female,0,No,No,15,Yes,Yes,No,Yes,No,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Mailed check,91.66,1410.77,Yes
+TEL00605,Male,0,No,No,5,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No,Yes,No internet service,One year,No,Credit card (automatic),93.03,439.01,Yes
+TEL00606,Male,0,No,No,22,Yes,No phone service,Fiber optic,No internet service,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,92.91,2025.29,Yes
+TEL00607,Female,0,No,No,36,Yes,No,DSL,No internet service,Yes,No,No,No,Yes,Two year,No,Bank transfer (automatic),40.15,1445.73,No
+TEL00608,Male,0,No,No,13,Yes,No phone service,Fiber optic,No,No internet service,No,No,No,No internet service,Month-to-month,Yes,Mailed check,64.91,850.91,Yes
+TEL00609,Male,1,Yes,Yes,19,Yes,No,Fiber optic,No,Yes,No,Yes,No internet service,No,Month-to-month,Yes,Credit card (automatic),101.12,1905.65,Yes
+TEL00610,Male,0,Yes,No,1,No,No phone service,Fiber optic,No,Yes,No internet service,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),58.15,60.07,No
+TEL00611,Male,0,No,No,3,Yes,No,DSL,No internet service,Yes,Yes,No,Yes,No,One year,No,Credit card (automatic),118.43,370.49,No
+TEL00612,Female,0,No,Yes,11,Yes,Yes,Fiber optic,No,No internet service,No,No,No internet service,Yes,Month-to-month,No,Electronic check,56.48,670.32,Yes
+TEL00613,Male,0,Yes,No,33,Yes,Yes,DSL,No,No,No,No,No,No internet service,Month-to-month,No,Mailed check,69.77,2299.25,No
+TEL00614,Female,1,No,No,48,Yes,Yes,Fiber optic,No,Yes,Yes,No internet service,No,Yes,Month-to-month,Yes,Bank transfer (automatic),67.45,3236.57,No
+TEL00615,Male,1,Yes,No,57,Yes,No,Fiber optic,No internet service,Yes,No,Yes,Yes,No,Two year,Yes,Mailed check,63.37,3650.28,No
+TEL00616,Male,0,No,No,45,Yes,Yes,DSL,Yes,No,No,No,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),104.56,4691.47,Yes
+TEL00617,Female,0,Yes,Yes,45,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),35.53,1565.74,No
+TEL00618,Female,0,Yes,No,68,Yes,No,No,Yes,Yes,No internet service,Yes,Yes,No internet service,Two year,No,Mailed check,76.77,5226.62,No
+TEL00619,Female,0,Yes,Yes,18,Yes,Yes,Fiber optic,No,No internet service,No,No internet service,Yes,No internet service,Month-to-month,No,Electronic check,81.86,1500.38,No
+TEL00620,Female,1,Yes,Yes,58,Yes,Yes,DSL,No,Yes,No internet service,No internet service,Yes,No,Month-to-month,No,Credit card (automatic),105.12,6105.99,No
+TEL00621,Female,0,Yes,Yes,68,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),80.92,5500.13,No
+TEL00622,Female,0,Yes,No,41,No,No,DSL,No,Yes,No internet service,No internet service,Yes,Yes,Month-to-month,No,Credit card (automatic),116.0,4719.79,No
+TEL00623,Female,0,Yes,No,61,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No internet service,Month-to-month,Yes,Mailed check,107.22,6538.96,No
+TEL00624,Female,0,Yes,No,10,Yes,Yes,Fiber optic,No internet service,No,No,No internet service,Yes,Yes,Month-to-month,Yes,Mailed check,54.87,579.53,Yes
+TEL00625,Male,0,Yes,Yes,64,Yes,Yes,DSL,No internet service,No,No internet service,No internet service,No,No,Month-to-month,Yes,Mailed check,105.99,6752.51,Yes
+TEL00626,Female,0,Yes,Yes,41,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Two year,Yes,Electronic check,115.85,4743.73,No
+TEL00627,Female,0,Yes,No,16,Yes,Yes,Fiber optic,No,No internet service,No,No,No,No internet service,One year,No,Electronic check,45.72,721.83,No
+TEL00628,Female,0,Yes,Yes,4,Yes,Yes,Fiber optic,Yes,No internet service,No,No,No internet service,No,One year,No,Mailed check,81.02,306.64,No
+TEL00629,Male,0,Yes,No,52,Yes,No phone service,DSL,No internet service,No,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),48.18,2511.56,No
+TEL00630,Female,1,Yes,No,31,Yes,No,DSL,No,No,No internet service,No,No internet service,No internet service,One year,No,Electronic check,84.96,2644.84,No
+TEL00631,Male,1,Yes,No,22,Yes,Yes,Fiber optic,Yes,No internet service,No,No,No internet service,No internet service,One year,Yes,Bank transfer (automatic),29.36,656.74,No
+TEL00632,Female,0,No,No,28,Yes,Yes,DSL,No internet service,Yes,No internet service,Yes,No internet service,No,Month-to-month,No,Bank transfer (automatic),93.42,2591.34,No
+TEL00633,Female,0,No,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,Two year,No,Mailed check,61.98,4421.41,No
+TEL00634,Female,0,No,Yes,31,Yes,No,DSL,No,Yes,No,Yes,Yes,No,One year,Yes,Credit card (automatic),78.73,2447.19,No
+TEL00635,Female,1,No,No,5,Yes,Yes,DSL,Yes,No internet service,No internet service,No,No,No,Two year,Yes,Electronic check,22.59,100.3,No
+TEL00636,Male,0,No,No,20,Yes,No phone service,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),89.54,1836.76,No
+TEL00637,Female,0,Yes,No,10,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),69.6,743.11,Yes
+TEL00638,Female,0,No,Yes,50,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,One year,No,Mailed check,82.53,4176.27,Yes
+TEL00639,Male,0,No,No,58,Yes,Yes,DSL,No,Yes,No,Yes,No,Yes,Two year,Yes,Credit card (automatic),51.57,2967.56,No
+TEL00640,Male,0,No,No,61,Yes,No,Fiber optic,No internet service,Yes,No,No,No internet service,Yes,Month-to-month,Yes,Mailed check,34.58,2123.61,No
+TEL00641,Male,0,No,No,46,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),63.54,2944.61,No
+TEL00642,Male,0,Yes,Yes,56,Yes,No,Fiber optic,No,Yes,No,No,No internet service,Yes,Two year,No,Electronic check,114.4,6425.36,No
+TEL00643,Male,0,No,No,30,Yes,Yes,Fiber optic,No,No internet service,No internet service,No,No,No,Month-to-month,Yes,Electronic check,42.78,1274.54,No
+TEL00644,Female,0,No,Yes,45,Yes,No,Fiber optic,No internet service,Yes,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),87.58,3973.08,No
+TEL00645,Male,0,Yes,No,7,Yes,No,Fiber optic,Yes,No internet service,No,No,No,No,One year,No,Credit card (automatic),24.98,174.87,No
+TEL00646,Female,0,No,No,39,No,No phone service,DSL,No,No,No,No internet service,Yes,Yes,Month-to-month,Yes,Electronic check,91.81,3583.79,No
+TEL00647,Female,0,Yes,No,40,No,No,Fiber optic,No internet service,Yes,Yes,Yes,No internet service,No,Month-to-month,Yes,Credit card (automatic),43.84,1715.15,No
+TEL00648,Male,0,No,No,2,Yes,No,DSL,Yes,Yes,No,No internet service,No,No,Month-to-month,Yes,Credit card (automatic),65.15,146.42,Yes
+TEL00649,Male,0,No,No,40,Yes,No,Fiber optic,No,No,No,Yes,No,No,Two year,Yes,Mailed check,56.78,2264.69,Yes
+TEL00650,Male,1,Yes,Yes,52,Yes,No,DSL,No internet service,No,No internet service,Yes,No,No,Month-to-month,No,Credit card (automatic),31.28,1638.18,No
+TEL00651,Female,0,No,Yes,26,Yes,No phone service,No,Yes,Yes,No,No,Yes,No internet service,One year,No,Credit card (automatic),54.56,1424.44,No
+TEL00652,Male,1,Yes,No,39,Yes,No,Fiber optic,No,No internet service,Yes,Yes,No internet service,Yes,Two year,Yes,Electronic check,55.01,2149.91,No
+TEL00653,Female,0,No,No,20,Yes,Yes,Fiber optic,Yes,No,No,No,No internet service,No,One year,Yes,Credit card (automatic),72.21,1443.06,No
+TEL00654,Male,0,No,Yes,19,Yes,Yes,Fiber optic,No internet service,No internet service,No internet service,No internet service,No,Yes,Month-to-month,Yes,Bank transfer (automatic),117.24,2247.22,Yes
+TEL00655,Male,0,No,Yes,9,Yes,No,DSL,No internet service,Yes,No,No,No,No internet service,Month-to-month,Yes,Electronic check,67.0,598.03,No
+TEL00656,Male,0,No,No,23,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),111.44,2526.74,No
+TEL00657,Male,0,Yes,Yes,58,Yes,Yes,No,No,No,No internet service,No internet service,Yes,No,One year,No,Bank transfer (automatic),66.16,3851.5,No
+TEL00658,Male,0,Yes,Yes,68,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,No,Credit card (automatic),30.75,2070.77,No
+TEL00659,Female,0,Yes,No,46,Yes,No phone service,DSL,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Credit card (automatic),43.02,1945.81,No
+TEL00660,Female,0,Yes,No,45,Yes,No,Fiber optic,Yes,Yes,No,No internet service,No,No internet service,Month-to-month,Yes,Mailed check,60.75,2708.19,No
+TEL00661,Female,0,Yes,No,44,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No internet service,Yes,Month-to-month,Yes,Mailed check,52.54,2318.84,No
+TEL00662,Male,0,Yes,No,34,No,Yes,DSL,Yes,No,No internet service,Yes,Yes,Yes,Two year,No,Electronic check,106.58,3621.31,No
+TEL00663,Female,0,Yes,Yes,30,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,87.86,2582.48,No
+TEL00664,Female,0,Yes,No,45,Yes,Yes,DSL,Yes,No internet service,No,Yes,Yes,No,Two year,No,Bank transfer (automatic),77.83,3492.76,No
+TEL00665,Male,0,No,No,57,Yes,No,DSL,Yes,Yes,No,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),69.12,3969.07,No
+TEL00666,Male,1,Yes,No,30,Yes,No,Fiber optic,No,No,No internet service,Yes,No,Yes,One year,Yes,Electronic check,59.73,1780.62,No
+TEL00667,Male,0,No,Yes,41,Yes,No,DSL,Yes,No,No internet service,No,No,Yes,Two year,No,Bank transfer (automatic),81.22,3325.88,No
+TEL00668,Male,0,Yes,Yes,34,Yes,No,No,Yes,No,No,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),32.46,1129.71,No
+TEL00669,Male,0,Yes,Yes,20,Yes,Yes,Fiber optic,Yes,No internet service,Yes,No internet service,No,No,Month-to-month,No,Electronic check,36.25,744.89,Yes
+TEL00670,Female,0,No,No,21,Yes,Yes,No,Yes,No internet service,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,50.31,1082.05,Yes
+TEL00671,Male,0,Yes,No,5,Yes,Yes,Fiber optic,No,Yes,No internet service,Yes,Yes,No,Month-to-month,No,Mailed check,37.12,116.29,No
+TEL00672,Male,0,Yes,No,32,Yes,Yes,No,No,No,No,No,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),87.71,2850.06,Yes
+TEL00673,Male,0,No,No,52,Yes,No,Fiber optic,No internet service,No internet service,No,Yes,Yes,No internet service,Month-to-month,No,Mailed check,22.48,1184.87,No
+TEL00674,Female,0,Yes,No,50,Yes,Yes,Fiber optic,No,Yes,No internet service,No,No,Yes,Month-to-month,Yes,Credit card (automatic),36.02,1862.54,No
+TEL00675,Male,0,Yes,No,71,Yes,No,Fiber optic,No,No,No internet service,No,Yes,No,One year,Yes,Mailed check,110.26,7808.9,No
+TEL00676,Male,0,No,Yes,2,Yes,Yes,No,No internet service,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,119.75,195.41,Yes
+TEL00677,Male,0,Yes,No,55,Yes,Yes,DSL,No,No,No internet service,Yes,No,Yes,Month-to-month,Yes,Electronic check,68.76,3781.98,Yes
+TEL00678,Female,0,No,No,58,Yes,Yes,Fiber optic,No,No,Yes,No,No,No internet service,Two year,No,Mailed check,69.54,4026.44,No
+TEL00679,Male,0,Yes,Yes,31,Yes,No,Fiber optic,No,No,No,No,No internet service,No internet service,Month-to-month,No,Mailed check,97.34,3033.88,No
+TEL00680,Male,0,No,No,20,Yes,No,Fiber optic,Yes,No internet service,No internet service,No internet service,Yes,Yes,Month-to-month,No,Bank transfer (automatic),23.62,499.27,No
+TEL00681,Male,0,No,No,26,No,No,No,Yes,No,Yes,Yes,No,No internet service,One year,No,Mailed check,62.7,1628.02,Yes
+TEL00682,Female,0,No,Yes,49,Yes,Yes,Fiber optic,Yes,No internet service,Yes,No,Yes,No,Two year,No,Electronic check,29.98,1463.0,Yes
+TEL00683,Male,0,No,No,62,Yes,No,DSL,No,No,No,No,No,No,One year,Yes,Electronic check,60.09,3738.65,No
+TEL00684,Male,0,Yes,Yes,46,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,Two year,No,Bank transfer (automatic),118.38,5439.07,No
+TEL00685,Female,0,No,Yes,37,No,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,95.36,3519.82,Yes
+TEL00686,Male,0,Yes,Yes,47,Yes,Yes,DSL,No internet service,No,Yes,No,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),118.5,5595.43,Yes
+TEL00687,Female,0,No,No,5,Yes,Yes,DSL,No,No internet service,Yes,Yes,No,Yes,Two year,Yes,Credit card (automatic),94.6,504.49,No
+TEL00688,Male,1,No,No,44,Yes,Yes,DSL,Yes,Yes,Yes,No,No,No,Two year,No,Mailed check,80.81,3582.74,No
+TEL00689,Female,0,Yes,Yes,3,Yes,No,Fiber optic,No,No internet service,No internet service,No,No,Yes,One year,Yes,Bank transfer (automatic),95.42,282.05,No
+TEL00690,Male,0,No,Yes,70,Yes,Yes,No,Yes,No,No,No,No,No internet service,Month-to-month,Yes,Credit card (automatic),85.91,5960.21,No
+TEL00691,Male,0,Yes,Yes,64,Yes,No,Fiber optic,No internet service,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,66.41,4246.53,No
+TEL00692,Male,0,No,Yes,37,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),49.25,1803.3,No
+TEL00693,Male,1,No,No,27,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Mailed check,72.02,1941.3,No
+TEL00694,Male,1,Yes,No,53,Yes,No,No,No,No,Yes,No,No,Yes,Two year,Yes,Bank transfer (automatic),45.85,2413.27,No
+TEL00695,Female,1,No,No,46,Yes,Yes,Fiber optic,No,No,No internet service,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),68.67,3158.3,Yes
+TEL00696,Female,0,No,No,51,Yes,No,DSL,No,Yes,No internet service,No,No internet service,Yes,Month-to-month,Yes,Electronic check,34.61,1739.13,No
+TEL00697,Male,0,Yes,No,37,Yes,Yes,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,76.54,2799.96,No
+TEL00698,Male,0,No,Yes,17,Yes,Yes,No,Yes,No,No internet service,Yes,No,Yes,Month-to-month,No,Electronic check,44.53,787.58,No
+TEL00699,Female,0,Yes,Yes,5,Yes,Yes,No,Yes,No,Yes,Yes,No internet service,No,One year,Yes,Electronic check,49.36,222.56,Yes
+TEL00700,Female,0,No,No,20,Yes,No,DSL,No,No,Yes,No,No internet service,No,One year,Yes,Electronic check,69.9,1398.01,No
+TEL00701,Male,0,Yes,No,38,No,No,No,No internet service,Yes,No,Yes,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),36.25,1401.36,Yes
+TEL00702,Male,0,No,No,30,Yes,No,DSL,No,No,No,No,No internet service,No,One year,Yes,Credit card (automatic),116.24,3510.06,No
+TEL00703,Female,0,No,No,36,Yes,Yes,DSL,No,No,No internet service,No,Yes,Yes,Two year,Yes,Mailed check,64.69,2348.71,Yes
+TEL00704,Female,0,Yes,No,20,Yes,No phone service,Fiber optic,No internet service,No,Yes,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),55.23,1112.17,No
+TEL00705,Female,0,Yes,No,68,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),22.92,1576.66,No
+TEL00706,Male,0,No,No,26,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),104.33,2746.91,No
+TEL00707,Female,0,No,Yes,61,Yes,No,No,No internet service,No,Yes,Yes,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),82.58,5048.01,No
+TEL00708,Male,0,Yes,Yes,28,Yes,No,No,No internet service,Yes,No,No internet service,Yes,Yes,Month-to-month,Yes,Electronic check,61.64,1679.99,No
+TEL00709,Female,0,Yes,Yes,32,Yes,No,DSL,No,Yes,No internet service,No,No internet service,No,One year,Yes,Bank transfer (automatic),44.55,1412.39,No
+TEL00710,Female,0,Yes,Yes,44,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),94.51,4175.85,No
+TEL00711,Male,0,No,No,19,Yes,No,Fiber optic,No internet service,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),114.55,2160.77,Yes
+TEL00712,Male,0,Yes,No,16,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No internet service,Yes,Two year,No,Credit card (automatic),58.08,969.78,Yes
+TEL00713,Male,0,No,No,27,Yes,No,No,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,33.49,902.65,No
+TEL00714,Male,0,No,No,58,No,Yes,Fiber optic,Yes,Yes,Yes,No internet service,No internet service,No,One year,Yes,Bank transfer (automatic),30.92,1795.49,No
+TEL00715,Male,0,No,Yes,10,Yes,No,DSL,No,No internet service,No internet service,Yes,No internet service,Yes,One year,Yes,Credit card (automatic),20.64,234.52,No
+TEL00716,Male,0,Yes,No,31,Yes,No,DSL,No internet service,Yes,Yes,No internet service,Yes,No,Two year,Yes,Electronic check,94.4,2921.83,No
+TEL00717,Male,0,Yes,No,49,Yes,No,No,No internet service,Yes,Yes,No internet service,Yes,No internet service,One year,Yes,Mailed check,118.14,5793.27,No
+TEL00718,Female,0,No,Yes,51,Yes,No,No,No,No internet service,No,No internet service,Yes,Yes,Two year,No,Credit card (automatic),119.28,6105.76,No
+TEL00719,Female,0,No,Yes,31,Yes,Yes,DSL,No,No internet service,No,No internet service,No,Yes,One year,No,Electronic check,98.42,3014.21,No
+TEL00720,Male,0,Yes,No,5,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,36.22,173.97,No
+TEL00721,Female,0,Yes,Yes,1,Yes,Yes,Fiber optic,No,No internet service,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),117.77,138.5,No
+TEL00722,Male,0,Yes,No,34,Yes,No,DSL,No,Yes,No,Yes,No internet service,No internet service,Month-to-month,No,Electronic check,52.78,1796.16,No
+TEL00723,Male,1,Yes,No,59,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),53.36,3184.92,No
+TEL00724,Female,0,Yes,No,2,Yes,No,No,Yes,Yes,Yes,Yes,No,No internet service,Month-to-month,Yes,Credit card (automatic),88.73,138.06,Yes
+TEL00725,Male,0,No,Yes,64,Yes,Yes,No,No,No,No,No internet service,No,No internet service,Month-to-month,No,Mailed check,24.9,1551.35,No
+TEL00726,Female,1,Yes,No,49,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,102.58,5045.66,Yes
+TEL00727,Male,0,No,No,0,Yes,No,Fiber optic,Yes,No,No internet service,Yes,Yes,No,Month-to-month,Yes,Mailed check,119.73,21.65,No
+TEL00728,Female,0,Yes,Yes,25,Yes,Yes,DSL,No internet service,Yes,No internet service,Yes,Yes,No,Month-to-month,Yes,Mailed check,97.51,2432.92,Yes
+TEL00729,Female,1,Yes,No,16,Yes,Yes,No,No,No,Yes,No,No,No,One year,No,Mailed check,98.17,1580.73,No
+TEL00730,Male,0,No,No,69,Yes,Yes,DSL,Yes,No,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),59.03,4091.7,No
+TEL00731,Male,0,Yes,No,40,Yes,No,DSL,Yes,Yes,No,Yes,No internet service,Yes,Two year,No,Credit card (automatic),26.59,1043.25,No
+TEL00732,Female,0,No,Yes,23,No,Yes,No,No,No internet service,No internet service,Yes,No internet service,No,Month-to-month,Yes,Credit card (automatic),99.27,2265.54,No
+TEL00733,Male,0,Yes,No,20,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Credit card (automatic),79.72,1599.14,No
+TEL00734,Male,0,No,Yes,41,Yes,No,No,No,Yes,No,No internet service,No internet service,Yes,Two year,Yes,Electronic check,110.93,4570.73,No
+TEL00735,Female,0,No,Yes,0,No,No,DSL,No,Yes,Yes,No,No internet service,Yes,Month-to-month,No,Mailed check,31.6,0.0,No
+TEL00736,Male,0,No,Yes,18,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Credit card (automatic),50.51,904.23,No
+TEL00737,Male,0,Yes,No,12,Yes,Yes,Fiber optic,No,Yes,No,Yes,No internet service,No,Month-to-month,No,Bank transfer (automatic),56.07,666.73,No
+TEL00738,Female,0,Yes,Yes,45,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,One year,Yes,Mailed check,88.33,3985.3,No
+TEL00739,Male,0,Yes,No,48,Yes,No,No,No,No,No internet service,No,No,Yes,Two year,Yes,Mailed check,98.77,4740.74,No
+TEL00740,Male,0,No,No,34,Yes,No,Fiber optic,Yes,No,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,116.1,3933.75,No
+TEL00741,Male,1,Yes,No,10,Yes,Yes,Fiber optic,Yes,No,No,Yes,No internet service,No,One year,Yes,Mailed check,49.54,526.61,Yes
+TEL00742,Male,0,Yes,No,27,Yes,Yes,Fiber optic,Yes,No,No,Yes,No internet service,No,Month-to-month,Yes,Mailed check,69.36,1859.24,No
+TEL00743,Male,0,Yes,No,61,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,Yes,Month-to-month,No,Mailed check,22.9,1389.6,No
+TEL00744,Female,0,Yes,Yes,14,Yes,Yes,No,Yes,No,No internet service,No,No internet service,No,Month-to-month,No,Bank transfer (automatic),45.3,594.41,No
+TEL00745,Male,0,Yes,Yes,11,Yes,No phone service,Fiber optic,Yes,No internet service,No internet service,Yes,Yes,No,Month-to-month,No,Mailed check,57.4,613.56,Yes
+TEL00746,Female,0,Yes,No,8,Yes,Yes,DSL,Yes,Yes,No internet service,No,No,No,Month-to-month,Yes,Electronic check,79.38,647.94,Yes
+TEL00747,Male,0,Yes,No,59,Yes,Yes,DSL,No,No,No,No,Yes,Yes,One year,Yes,Credit card (automatic),67.08,3965.74,No
+TEL00748,Female,0,No,No,8,Yes,Yes,No,No,No internet service,No,No internet service,Yes,No,Month-to-month,No,Mailed check,56.45,466.59,Yes
+TEL00749,Female,1,Yes,No,42,Yes,Yes,No,No internet service,No,No,Yes,Yes,No internet service,Month-to-month,Yes,Mailed check,82.41,3474.99,No
+TEL00750,Female,1,Yes,No,72,Yes,Yes,No,No,No internet service,Yes,No,No internet service,No,One year,No,Bank transfer (automatic),102.86,7458.11,No
+TEL00751,Male,0,No,No,46,Yes,Yes,DSL,No,Yes,No,No internet service,No,Yes,Month-to-month,No,Bank transfer (automatic),44.17,2013.12,No
+TEL00752,Female,0,No,No,30,Yes,Yes,Fiber optic,No,No,No,No internet service,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),54.29,1588.21,No
+TEL00753,Female,0,Yes,Yes,15,Yes,Yes,Fiber optic,Yes,Yes,No,No internet service,No internet service,Yes,One year,No,Electronic check,90.49,1331.09,Yes
+TEL00754,Male,0,No,No,0,Yes,No,Fiber optic,No internet service,Yes,Yes,Yes,No internet service,No internet service,Two year,No,Bank transfer (automatic),97.79,0.0,Yes
+TEL00755,Male,0,No,Yes,11,No,No,DSL,No internet service,No internet service,No,No internet service,Yes,No internet service,Month-to-month,Yes,Electronic check,102.54,1103.58,No
+TEL00756,Female,1,No,No,69,Yes,Yes,Fiber optic,Yes,Yes,No,No internet service,No,Yes,Month-to-month,No,Credit card (automatic),40.93,2826.51,No
+TEL00757,Male,0,No,Yes,10,Yes,No,DSL,No,No internet service,No,Yes,No,No internet service,Two year,Yes,Mailed check,73.93,770.62,No
+TEL00758,Female,0,No,No,1,No,Yes,Fiber optic,Yes,No,Yes,Yes,No,Yes,Two year,Yes,Mailed check,110.0,148.49,No
+TEL00759,Female,0,Yes,No,59,Yes,No phone service,DSL,No,No internet service,No,No internet service,No,No,Month-to-month,Yes,Mailed check,59.2,3505.41,No
+TEL00760,Male,1,Yes,Yes,30,No,No phone service,DSL,No,No internet service,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,62.99,1943.23,No
+TEL00761,Female,0,No,Yes,26,Yes,No,DSL,No internet service,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),118.48,3071.57,Yes
+TEL00762,Male,0,No,No,52,Yes,Yes,No,Yes,No internet service,No,No,No,No,One year,No,Mailed check,31.31,1587.31,No
+TEL00763,Male,0,Yes,Yes,38,No,No,Fiber optic,No,No,No internet service,No,Yes,No,Two year,Yes,Electronic check,90.56,3467.61,No
+TEL00764,Male,1,Yes,No,66,Yes,Yes,No,No,No,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),105.02,6885.36,No
+TEL00765,Female,0,No,No,34,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No internet service,Month-to-month,No,Mailed check,35.08,1173.84,No
+TEL00766,Male,0,Yes,Yes,52,Yes,No,Fiber optic,No,Yes,No internet service,No,No,Yes,One year,Yes,Electronic check,91.45,4768.4,No
+TEL00767,Male,0,No,Yes,64,Yes,No,Fiber optic,No,Yes,No,No internet service,No,Yes,Two year,No,Credit card (automatic),66.97,4283.52,No
+TEL00768,Female,1,No,No,33,Yes,No,Fiber optic,No,Yes,No internet service,Yes,No,No internet service,Month-to-month,Yes,Mailed check,105.29,3469.8,No
+TEL00769,Female,0,No,No,20,Yes,No,Fiber optic,No internet service,No,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic),110.75,2185.48,No
+TEL00770,Female,0,No,Yes,71,Yes,No,Fiber optic,Yes,Yes,No,Yes,No internet service,No,Month-to-month,No,Electronic check,107.25,7614.48,No
+TEL00771,Male,1,No,No,16,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,26.44,448.13,No
+TEL00772,Male,0,No,No,2,Yes,No,No,Yes,No,No,No internet service,No,Yes,One year,Yes,Mailed check,95.69,191.88,Yes
+TEL00773,Female,0,No,No,42,Yes,No,DSL,Yes,No,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,112.15,4689.54,No
+TEL00774,Male,0,No,No,72,Yes,No phone service,Fiber optic,No,No internet service,No,Yes,No,No,Two year,No,Credit card (automatic),82.13,5882.17,No
+TEL00775,Male,0,No,No,6,Yes,No phone service,DSL,No internet service,No internet service,No,No internet service,No,No,Month-to-month,No,Mailed check,80.09,460.3,Yes
+TEL00776,Male,0,Yes,No,62,Yes,No,DSL,No,No internet service,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),24.5,1528.81,No
+TEL00777,Female,0,No,No,60,Yes,No,Fiber optic,No,No,No internet service,Yes,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),105.6,6344.59,No
+TEL00778,Female,0,Yes,No,67,Yes,No,Fiber optic,No,Yes,No,No,No,No internet service,Month-to-month,No,Mailed check,24.64,1630.87,No
+TEL00779,Female,1,No,No,30,Yes,Yes,Fiber optic,Yes,No internet service,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),51.35,1485.23,No
+TEL00780,Male,0,No,Yes,18,Yes,No,DSL,No internet service,Yes,No internet service,No internet service,No,No internet service,One year,No,Bank transfer (automatic),112.59,2037.12,No
+TEL00781,Male,0,Yes,No,37,Yes,Yes,No,No,Yes,No,No,No internet service,No internet service,Month-to-month,No,Electronic check,114.97,4231.45,No
+TEL00782,Male,0,Yes,Yes,10,No,Yes,No,No,Yes,No,Yes,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),119.19,1209.13,Yes
+TEL00783,Female,0,Yes,Yes,61,No,Yes,Fiber optic,No internet service,No,Yes,No,No,No,One year,Yes,Electronic check,67.64,4107.14,No
+TEL00784,Female,0,No,Yes,48,Yes,No,No,No,No,Yes,No internet service,No,Yes,Month-to-month,Yes,Mailed check,37.74,1786.82,No
+TEL00785,Female,1,Yes,Yes,35,No,No,DSL,Yes,Yes,No internet service,No,No internet service,Yes,One year,Yes,Mailed check,68.79,2411.48,No
+TEL00786,Male,1,Yes,No,37,Yes,Yes,Fiber optic,No,No,No,No,No internet service,No internet service,Month-to-month,No,Mailed check,30.23,1177.45,No
+TEL00787,Female,0,No,No,51,Yes,Yes,No,No,Yes,No internet service,No,Yes,No,Month-to-month,No,Electronic check,107.25,5488.48,Yes
+TEL00788,Male,0,No,No,38,Yes,Yes,No,No,Yes,Yes,No,No internet service,No internet service,One year,No,Bank transfer (automatic),76.05,2893.31,No
+TEL00789,Male,0,Yes,Yes,61,Yes,Yes,No,No internet service,Yes,No,No,No,No,One year,Yes,Mailed check,60.45,3696.42,Yes
+TEL00790,Female,0,Yes,No,67,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Two year,Yes,Electronic check,27.95,1828.87,No
+TEL00791,Female,0,No,No,69,Yes,No,No,No,No,No,No,No,No,Month-to-month,No,Electronic check,60.52,4147.82,No
+TEL00792,Female,0,No,No,45,Yes,Yes,Fiber optic,No internet service,Yes,No,Yes,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),106.62,4735.13,Yes
+TEL00793,Male,0,No,No,54,Yes,Yes,DSL,No,Yes,No,No,No internet service,Yes,One year,Yes,Bank transfer (automatic),90.34,4921.61,No
+TEL00794,Male,0,Yes,No,22,No,Yes,DSL,No,Yes,No,No,No,No,One year,Yes,Bank transfer (automatic),28.25,659.68,No
+TEL00795,Female,0,Yes,No,2,Yes,No,Fiber optic,Yes,No,No internet service,Yes,Yes,No internet service,One year,No,Bank transfer (automatic),35.99,81.8,No
+TEL00796,Female,0,Yes,No,29,Yes,No,Fiber optic,No,No internet service,Yes,Yes,No,Yes,One year,No,Credit card (automatic),59.23,1721.05,No
+TEL00797,Male,0,No,No,63,Yes,Yes,Fiber optic,No,No,No,No internet service,Yes,Yes,One year,Yes,Credit card (automatic),30.14,1860.03,No
+TEL00798,Female,0,Yes,No,9,Yes,Yes,No,Yes,No,No,Yes,No,No,Month-to-month,No,Credit card (automatic),113.4,1015.12,No
+TEL00799,Female,0,Yes,No,39,Yes,No,Fiber optic,No,No internet service,Yes,Yes,No,No internet service,One year,Yes,Credit card (automatic),85.23,3368.78,No
+TEL00800,Female,0,No,Yes,14,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),29.48,416.01,No
+TEL00801,Female,0,No,No,31,Yes,No,Fiber optic,Yes,Yes,No internet service,No,Yes,Yes,Month-to-month,Yes,Mailed check,98.81,3048.99,Yes
+TEL00802,Female,0,No,No,10,Yes,No phone service,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),56.84,524.45,No
+TEL00803,Male,0,Yes,Yes,53,Yes,No,Fiber optic,Yes,Yes,Yes,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),44.49,2392.48,Yes
+TEL00804,Male,0,No,No,59,Yes,No phone service,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,77.0,4541.25,No
+TEL00805,Male,0,Yes,No,55,Yes,Yes,Fiber optic,No,No,Yes,Yes,No internet service,Yes,Two year,Yes,Bank transfer (automatic),21.34,1129.78,No
+TEL00806,Male,1,Yes,Yes,51,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,No internet service,One year,No,Bank transfer (automatic),66.54,3370.43,No
+TEL00807,Male,0,No,Yes,17,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),104.38,1742.52,Yes
+TEL00808,Female,0,Yes,Yes,38,Yes,Yes,No,No,No,Yes,Yes,Yes,No internet service,Two year,Yes,Credit card (automatic),112.81,4283.49,No
+TEL00809,Female,0,No,No,7,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),54.26,385.0,Yes
+TEL00810,Male,1,No,Yes,27,Yes,No,Fiber optic,No,No internet service,No internet service,Yes,No internet service,No,Two year,Yes,Credit card (automatic),84.24,2261.9,No
+TEL00811,Female,0,No,No,36,Yes,No,Fiber optic,No,No,Yes,No internet service,No,No,Month-to-month,Yes,Credit card (automatic),42.68,1555.91,No
+TEL00812,Male,1,Yes,No,48,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),76.02,3650.93,No
+TEL00813,Male,0,Yes,No,7,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,No,Mailed check,45.4,344.36,Yes
+TEL00814,Female,0,Yes,No,59,No,Yes,Fiber optic,No internet service,Yes,Yes,No internet service,No,No,Month-to-month,Yes,Electronic check,77.14,4542.33,No
+TEL00815,Male,0,Yes,Yes,33,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,37.17,1302.74,No
+TEL00816,Male,0,Yes,Yes,64,Yes,Yes,Fiber optic,No internet service,Yes,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),114.12,7289.57,No
+TEL00817,Female,0,Yes,No,38,Yes,No,DSL,No internet service,Yes,Yes,No,No,Yes,One year,Yes,Credit card (automatic),108.69,4107.64,No
+TEL00818,Female,0,No,Yes,39,Yes,No,DSL,No,No internet service,No,No internet service,Yes,Yes,Month-to-month,No,Credit card (automatic),53.69,2068.25,No
+TEL00819,Male,0,No,Yes,50,Yes,No,Fiber optic,Yes,No internet service,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),97.67,4878.23,No
+TEL00820,Male,1,No,No,59,Yes,Yes,Fiber optic,Yes,No,No internet service,No,No internet service,No,Two year,Yes,Bank transfer (automatic),29.55,1700.46,No
+TEL00821,Female,0,Yes,Yes,11,Yes,No,Fiber optic,No internet service,No,No internet service,No,No internet service,Yes,One year,No,Credit card (automatic),94.04,1041.8,Yes
+TEL00822,Male,0,Yes,No,37,Yes,No phone service,No,Yes,No,No internet service,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),48.25,1737.62,No
+TEL00823,Female,0,Yes,No,2,Yes,Yes,Fiber optic,No internet service,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,33.56,71.16,Yes
+TEL00824,Male,0,Yes,No,34,Yes,Yes,DSL,No,No internet service,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),87.82,2952.1,No
+TEL00825,Male,0,Yes,No,59,Yes,Yes,Fiber optic,No,No,No,No internet service,Yes,No,One year,No,Mailed check,66.98,3942.29,No
+TEL00826,Female,1,No,No,63,Yes,Yes,DSL,No,No,Yes,No,No internet service,Yes,One year,Yes,Bank transfer (automatic),73.01,4614.74,No
+TEL00827,Male,0,Yes,No,20,Yes,No,Fiber optic,Yes,No internet service,No internet service,Yes,No,No,Month-to-month,No,Bank transfer (automatic),72.05,1498.6,Yes
+TEL00828,Male,0,Yes,No,28,Yes,Yes,DSL,No,No,No,No,No,No internet service,Two year,Yes,Mailed check,25.94,699.37,Yes
+TEL00829,Male,0,No,No,40,Yes,No,Fiber optic,No internet service,Yes,Yes,Yes,No,No,One year,No,Mailed check,25.14,1001.84,Yes
+TEL00830,Female,0,No,Yes,28,No,No phone service,Fiber optic,Yes,Yes,No internet service,Yes,Yes,No,One year,Yes,Electronic check,80.12,2225.27,No
+TEL00831,Female,0,No,No,12,Yes,Yes,Fiber optic,No internet service,No,Yes,No,No,No,Month-to-month,No,Mailed check,82.39,966.93,Yes
+TEL00832,Female,0,Yes,Yes,22,Yes,Yes,DSL,No internet service,Yes,No,Yes,No internet service,No internet service,One year,No,Credit card (automatic),24.72,525.97,No
+TEL00833,Female,0,No,Yes,29,Yes,No,DSL,Yes,Yes,Yes,No internet service,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),57.84,1697.96,No
+TEL00834,Female,1,Yes,Yes,37,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),81.29,2995.53,No
+TEL00835,Male,1,Yes,No,67,Yes,No,Fiber optic,Yes,Yes,No internet service,No,No internet service,Yes,Month-to-month,No,Credit card (automatic),85.67,5796.12,Yes
+TEL00836,Male,1,No,No,39,Yes,Yes,DSL,No,No internet service,No,No internet service,No,Yes,Month-to-month,Yes,Credit card (automatic),102.83,4020.77,No
+TEL00837,Male,0,No,No,28,Yes,No,No,No internet service,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,62.07,1712.71,Yes
+TEL00838,Female,0,Yes,No,48,Yes,No phone service,Fiber optic,No internet service,Yes,No,No internet service,Yes,Yes,One year,No,Mailed check,74.83,3582.67,No
+TEL00839,Female,1,No,Yes,56,Yes,Yes,Fiber optic,No internet service,No,No internet service,No internet service,No,No internet service,Two year,No,Electronic check,77.86,4340.11,No
+TEL00840,Male,0,Yes,No,31,Yes,No,DSL,Yes,Yes,No internet service,No,No,Yes,Two year,Yes,Electronic check,51.2,1607.2,No
+TEL00841,Female,0,Yes,No,35,Yes,No,Fiber optic,No,No,No internet service,Yes,No,No,One year,No,Electronic check,25.38,847.33,Yes
+TEL00842,Male,0,Yes,No,15,Yes,No,DSL,Yes,No,No internet service,Yes,Yes,Yes,Two year,Yes,Mailed check,20.42,272.78,No
+TEL00843,Male,0,No,Yes,63,Yes,Yes,DSL,No internet service,Yes,No,No internet service,No,No,One year,Yes,Electronic check,103.61,6512.64,No
+TEL00844,Female,0,Yes,Yes,63,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),40.02,2538.33,No
+TEL00845,Female,1,No,No,12,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No internet service,No internet service,No,One year,Yes,Bank transfer (automatic),83.03,1027.19,No
+TEL00846,Female,0,Yes,No,25,Yes,No phone service,No,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),77.7,1977.01,No
+TEL00847,Female,0,No,No,19,Yes,Yes,No,Yes,No internet service,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),59.96,1152.49,Yes
+TEL00848,Female,0,No,No,67,Yes,Yes,DSL,Yes,No internet service,No,Yes,No internet service,No,Month-to-month,Yes,Credit card (automatic),103.35,6922.38,No
+TEL00849,Male,0,Yes,No,4,Yes,No,DSL,Yes,Yes,Yes,No internet service,Yes,No internet service,Month-to-month,Yes,Electronic check,89.84,379.23,No
+TEL00850,Male,0,Yes,No,15,Yes,Yes,Fiber optic,No internet service,No,No,Yes,Yes,No,Two year,No,Mailed check,22.27,305.44,No
+TEL00851,Male,0,Yes,Yes,22,Yes,No,No,No,No,No internet service,No,Yes,No,Two year,Yes,Mailed check,97.67,2102.62,No
+TEL00852,Male,0,No,Yes,40,Yes,Yes,No,Yes,No internet service,No,No internet service,Yes,No,Month-to-month,No,Bank transfer (automatic),70.7,2838.92,No
+TEL00853,Male,0,Yes,Yes,18,Yes,No,DSL,No,Yes,No,Yes,No internet service,No internet service,One year,Yes,Bank transfer (automatic),54.7,959.46,Yes
+TEL00854,Female,0,No,No,39,Yes,Yes,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),92.69,3613.28,Yes
+TEL00855,Female,1,Yes,No,54,Yes,No,DSL,No,Yes,No,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),88.61,4787.93,No
+TEL00856,Male,0,No,No,60,No,No,No,Yes,Yes,Yes,No internet service,Yes,No internet service,Month-to-month,No,Electronic check,51.06,3069.8,No
+TEL00857,Female,0,No,No,7,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),118.3,851.54,No
+TEL00858,Female,0,No,No,10,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),84.87,869.5,Yes
+TEL00859,Male,0,No,No,6,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),80.58,488.36,No
+TEL00860,Male,0,Yes,No,66,Yes,No,DSL,No,No internet service,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),26.99,1770.29,No
+TEL00861,Male,0,No,No,47,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Electronic check,47.93,2255.4,No
+TEL00862,Male,0,Yes,No,38,Yes,Yes,DSL,No,No internet service,Yes,Yes,No,No internet service,Two year,Yes,Electronic check,64.7,2443.69,No
+TEL00863,Female,0,Yes,No,57,Yes,Yes,Fiber optic,No,No,No,No,No internet service,No,Month-to-month,Yes,Electronic check,83.06,4729.51,Yes
+TEL00864,Male,0,No,No,42,Yes,No,Fiber optic,No,No internet service,No,Yes,No internet service,Yes,Month-to-month,Yes,Electronic check,71.28,3059.21,Yes
+TEL00865,Male,0,No,No,17,Yes,No,Fiber optic,No,No,No,No internet service,No,No,Month-to-month,No,Mailed check,96.3,1641.65,Yes
+TEL00866,Male,0,No,No,37,Yes,No,DSL,Yes,Yes,No internet service,No,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),46.26,1722.88,No
+TEL00867,Male,0,Yes,No,51,Yes,No,No,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,90.22,4583.58,No
+TEL00868,Male,0,Yes,No,2,Yes,No,Fiber optic,No,No internet service,Yes,No internet service,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),101.66,228.82,No
+TEL00869,Female,0,Yes,Yes,44,Yes,No,DSL,Yes,Yes,No,No internet service,No,Yes,One year,Yes,Credit card (automatic),96.5,4265.01,No
+TEL00870,Female,0,No,No,36,Yes,No,DSL,No,No,Yes,Yes,No,No internet service,One year,No,Credit card (automatic),97.08,3514.06,No
+TEL00871,Female,0,Yes,No,5,Yes,Yes,Fiber optic,Yes,No,Yes,No internet service,No,No internet service,One year,Yes,Bank transfer (automatic),108.85,549.62,No
+TEL00872,Female,1,Yes,Yes,19,Yes,No phone service,DSL,No,Yes,No,Yes,No,Yes,One year,Yes,Credit card (automatic),28.42,565.83,No
+TEL00873,Female,0,Yes,No,32,Yes,No,DSL,No,Yes,Yes,Yes,No internet service,No internet service,Month-to-month,Yes,Mailed check,89.72,2902.83,No
+TEL00874,Female,0,Yes,Yes,25,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,116.87,2928.83,No
+TEL00875,Male,1,Yes,No,21,Yes,Yes,DSL,No,No,No internet service,Yes,No internet service,No,Month-to-month,Yes,Mailed check,77.37,1621.9,Yes
+TEL00876,Male,0,Yes,No,47,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),41.73,1983.67,Yes
+TEL00877,Male,0,No,Yes,29,Yes,No,Fiber optic,No internet service,Yes,No internet service,No,No,Yes,Month-to-month,No,Mailed check,119.88,3453.92,Yes
+TEL00878,Male,1,No,No,36,Yes,Yes,DSL,No,No,No internet service,No internet service,Yes,No,Month-to-month,No,Credit card (automatic),37.47,1330.97,No
+TEL00879,Male,0,Yes,No,58,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check,53.56,3105.15,No
+TEL00880,Male,0,No,No,6,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,No,Electronic check,37.21,179.73,No
+TEL00881,Female,0,No,Yes,26,Yes,No,DSL,No,Yes,No,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),66.45,1748.39,Yes
+TEL00882,Male,0,Yes,No,5,Yes,Yes,DSL,No,Yes,No,Yes,No,No,One year,Yes,Credit card (automatic),61.89,285.38,No
+TEL00883,Female,0,Yes,No,67,Yes,Yes,Fiber optic,No,No internet service,Yes,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),69.12,4619.25,No
+TEL00884,Female,1,Yes,No,13,Yes,Yes,No,No,Yes,Yes,No,No,No internet service,Two year,No,Mailed check,112.8,1461.07,No
+TEL00885,Male,1,Yes,Yes,59,Yes,No,Fiber optic,No internet service,No,Yes,No,No,Yes,Two year,Yes,Electronic check,67.83,4002.95,No
+TEL00886,Male,0,No,No,13,Yes,No,DSL,No internet service,Yes,No,No,No internet service,Yes,Two year,Yes,Mailed check,71.46,920.39,Yes
+TEL00887,Female,0,No,No,23,Yes,No phone service,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,108.67,2497.73,Yes
+TEL00888,Female,0,Yes,No,44,Yes,No,DSL,No internet service,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,101.78,4476.83,No
+TEL00889,Female,1,No,No,60,Yes,No,No,No internet service,No internet service,No internet service,No,No,Yes,One year,No,Credit card (automatic),43.97,2627.02,No
+TEL00890,Female,0,Yes,Yes,12,No,No,DSL,Yes,No,No,No internet service,No,No,One year,No,Credit card (automatic),21.29,236.15,No
+TEL00891,Female,1,No,Yes,15,Yes,No,No,No,Yes,No,Yes,No,Yes,One year,Yes,Credit card (automatic),82.95,1271.29,No
+TEL00892,Male,0,No,No,64,Yes,No phone service,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,104.48,6634.11,Yes
+TEL00893,Male,0,Yes,No,23,Yes,No,Fiber optic,Yes,No,No internet service,No,No internet service,No,Month-to-month,Yes,Electronic check,75.29,1726.53,No
+TEL00894,Male,0,Yes,Yes,15,Yes,Yes,No,Yes,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,41.12,605.08,Yes
+TEL00895,Male,0,No,No,54,Yes,No,DSL,No,No internet service,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),94.14,5094.03,No
+TEL00896,Male,0,No,No,6,Yes,Yes,Fiber optic,Yes,No,No internet service,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),86.95,485.34,Yes
+TEL00897,Male,0,Yes,Yes,63,Yes,Yes,DSL,Yes,No,Yes,No,No,No internet service,Two year,Yes,Mailed check,76.5,4807.01,No
+TEL00898,Female,1,Yes,Yes,63,Yes,No,No,Yes,Yes,No,No,Yes,No internet service,Month-to-month,Yes,Electronic check,106.33,6696.23,Yes
+TEL00899,Female,0,Yes,No,62,Yes,No,Fiber optic,No,No internet service,Yes,No internet service,Yes,No,One year,No,Mailed check,98.42,6128.79,No
+TEL00900,Male,0,No,No,21,Yes,Yes,DSL,No internet service,No,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),86.8,1831.1,No
+TEL00901,Female,0,No,Yes,8,Yes,Yes,No,No internet service,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),86.48,662.25,No
+TEL00902,Female,0,No,No,31,Yes,No,DSL,No,No internet service,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),86.22,2660.63,No
+TEL00903,Female,1,No,No,24,Yes,Yes,DSL,Yes,No internet service,Yes,No,No,Yes,One year,No,Bank transfer (automatic),72.52,1762.63,No
+TEL00904,Male,0,No,No,70,Yes,Yes,Fiber optic,No internet service,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,66.39,4617.28,No
+TEL00905,Female,0,No,No,46,Yes,No,Fiber optic,Yes,Yes,No internet service,No internet service,No internet service,Yes,Month-to-month,No,Credit card (automatic),90.96,4182.19,No
+TEL00906,Male,0,Yes,No,68,Yes,No,No,No internet service,No,No internet service,No internet service,No internet service,Yes,Two year,Yes,Electronic check,81.05,5511.17,No
+TEL00907,Female,1,No,No,54,Yes,No,Fiber optic,No,No internet service,Yes,Yes,Yes,Yes,One year,No,Mailed check,69.0,3716.36,No
+TEL00908,Female,0,Yes,Yes,52,Yes,No,Fiber optic,No,No,No,No,No,No internet service,Two year,No,Credit card (automatic),32.67,1766.23,No
+TEL00909,Female,1,Yes,No,8,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,No,Two year,Yes,Bank transfer (automatic),90.19,711.2,Yes
+TEL00910,Female,0,No,Yes,5,Yes,Yes,DSL,Yes,Yes,No,No,No internet service,No,Month-to-month,Yes,Electronic check,84.6,434.24,No
+TEL00911,Male,0,No,No,3,Yes,No,No,No,Yes,No,No internet service,No,Yes,One year,No,Bank transfer (automatic),54.22,143.5,No
+TEL00912,Female,1,No,Yes,43,Yes,No,DSL,No,Yes,No,No,No,No internet service,One year,Yes,Electronic check,55.63,2405.28,No
+TEL00913,Female,1,Yes,No,14,Yes,Yes,Fiber optic,No internet service,No,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,44.67,647.15,No
+TEL00914,Male,1,No,Yes,72,No,Yes,DSL,No,Yes,No,No internet service,No internet service,Yes,One year,No,Credit card (automatic),116.19,8350.98,No
+TEL00915,Male,0,No,Yes,9,Yes,Yes,DSL,No,No,Yes,No,Yes,No,One year,No,Mailed check,106.02,952.81,Yes
+TEL00916,Female,0,Yes,Yes,69,Yes,Yes,Fiber optic,Yes,No internet service,Yes,Yes,No internet service,No,Two year,No,Credit card (automatic),76.1,5228.52,No
+TEL00917,Male,0,Yes,No,48,Yes,Yes,Fiber optic,No,No,No,No internet service,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),60.17,2859.55,No
+TEL00918,Male,0,No,No,7,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic),93.68,681.68,Yes
+TEL00919,Female,1,Yes,Yes,4,No,No,No,No,No internet service,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),72.77,277.23,Yes
+TEL00920,Male,1,No,No,28,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),117.59,3232.18,Yes
+TEL00921,Male,0,Yes,No,24,Yes,No,Fiber optic,No internet service,No internet service,No,No internet service,Yes,No,One year,No,Electronic check,25.51,656.37,No
+TEL00922,Male,0,Yes,No,23,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),23.43,518.84,No
+TEL00923,Female,0,No,No,38,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,No,Mailed check,76.86,2914.52,Yes
+TEL00924,Female,0,Yes,No,9,Yes,No phone service,DSL,No internet service,No,No internet service,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),40.33,403.99,No
+TEL00925,Female,0,No,Yes,9,Yes,Yes,Fiber optic,No,No,Yes,No internet service,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),80.43,720.33,No
+TEL00926,Male,0,No,No,50,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),98.14,4902.92,No
+TEL00927,Male,0,Yes,Yes,72,Yes,No,No,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,33.81,2403.62,No
+TEL00928,Female,0,No,No,19,Yes,Yes,No,No internet service,No,Yes,No internet service,No,No internet service,Two year,Yes,Credit card (automatic),64.06,1176.27,No
+TEL00929,Female,0,No,No,68,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,88.87,6039.0,No
+TEL00930,Male,0,No,No,25,Yes,Yes,DSL,No,No,Yes,Yes,No internet service,No,Two year,No,Bank transfer (automatic),103.39,2593.82,No
+TEL00931,Male,1,No,No,24,Yes,No,No,No,No,No,No,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),69.63,1678.76,No
+TEL00932,Male,0,No,No,6,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),40.62,231.69,No
+TEL00933,Female,0,No,No,30,Yes,No,DSL,No internet service,Yes,No,No,Yes,No internet service,One year,Yes,Electronic check,78.58,2357.91,No
+TEL00934,Male,0,Yes,Yes,36,Yes,No,DSL,No,No,No,No,No internet service,Yes,One year,Yes,Mailed check,65.45,2310.27,No
+TEL00935,Female,0,No,Yes,48,Yes,No,DSL,Yes,No,No,No,Yes,No internet service,One year,No,Electronic check,97.19,4676.62,No
+TEL00936,Male,1,No,No,11,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),75.56,835.2,No
+TEL00937,Female,0,No,No,13,Yes,No,DSL,No internet service,No,No,No internet service,Yes,No,Two year,Yes,Bank transfer (automatic),47.94,672.56,No
+TEL00938,Female,0,No,No,31,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,One year,Yes,Bank transfer (automatic),95.44,2958.83,No
+TEL00939,Female,1,Yes,Yes,5,Yes,No,Fiber optic,Yes,Yes,Yes,No internet service,No,Yes,Month-to-month,Yes,Credit card (automatic),71.77,335.28,Yes
+TEL00940,Male,1,No,No,10,Yes,Yes,No,Yes,No,Yes,Yes,No internet service,No,Month-to-month,No,Mailed check,37.75,376.23,Yes
+TEL00941,Male,0,No,Yes,45,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,No,One year,Yes,Mailed check,76.31,3425.76,No
+TEL00942,Female,0,Yes,Yes,69,Yes,No,Fiber optic,Yes,Yes,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,114.83,7934.14,No
+TEL00943,Male,0,Yes,Yes,41,Yes,Yes,DSL,No,No,Yes,Yes,No,No internet service,Month-to-month,No,Electronic check,90.55,3713.22,No
+TEL00944,Female,0,No,No,10,No,Yes,No,Yes,No,Yes,No,No,Yes,One year,Yes,Credit card (automatic),49.88,467.3,No
+TEL00945,Female,0,No,No,72,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),91.09,6517.59,No
+TEL00946,Female,0,No,No,38,Yes,Yes,DSL,Yes,Yes,Yes,No internet service,No internet service,No,One year,Yes,Mailed check,48.26,1840.45,No
+TEL00947,Male,1,Yes,No,52,Yes,Yes,DSL,No,No,No,No,No,No,One year,No,Credit card (automatic),74.27,3896.62,No
+TEL00948,Female,0,Yes,No,14,Yes,Yes,Fiber optic,No,No,No,No,No,No,One year,Yes,Electronic check,72.66,1019.22,Yes
+TEL00949,Male,0,No,No,42,Yes,Yes,Fiber optic,No,No,No,Yes,No internet service,No,One year,Yes,Electronic check,44.74,1899.41,No
+TEL00950,Female,0,No,No,5,Yes,No,Fiber optic,No,No,No internet service,No internet service,No,No,Two year,No,Mailed check,54.79,299.27,No
+TEL00951,Female,0,No,No,45,Yes,No,DSL,No internet service,No,Yes,Yes,No,No,One year,No,Mailed check,114.22,5146.57,No
+TEL00952,Female,0,No,No,14,Yes,No,Fiber optic,No,No internet service,No,Yes,No,No,Two year,No,Electronic check,45.06,610.48,Yes
+TEL00953,Male,1,No,Yes,66,Yes,No,Fiber optic,No internet service,Yes,No,Yes,No internet service,No,Month-to-month,No,Bank transfer (automatic),100.1,6611.48,No
+TEL00954,Female,1,No,Yes,3,No,No,DSL,No,Yes,No,Yes,No internet service,Yes,One year,Yes,Credit card (automatic),86.74,290.4,No
+TEL00955,Male,0,No,No,47,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No,No,Yes,One year,No,Mailed check,73.26,3456.47,No
+TEL00956,Male,0,No,No,10,Yes,No,Fiber optic,No internet service,Yes,Yes,Yes,Yes,No,Month-to-month,No,Mailed check,33.75,356.21,No
+TEL00957,Female,0,No,No,50,Yes,Yes,Fiber optic,No,No,No,Yes,No internet service,No internet service,Month-to-month,Yes,Electronic check,40.46,2011.44,No
+TEL00958,Male,0,Yes,No,36,Yes,No,DSL,No,No internet service,No,No internet service,No internet service,Yes,One year,Yes,Mailed check,37.9,1359.34,No
+TEL00959,Male,1,Yes,Yes,70,Yes,No phone service,Fiber optic,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),78.68,5504.63,No
+TEL00960,Female,0,No,No,47,Yes,No,DSL,No,Yes,No internet service,No,No internet service,Yes,Two year,No,Credit card (automatic),117.34,5513.7,No
+TEL00961,Female,0,No,No,27,Yes,Yes,DSL,No internet service,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,107.72,2937.64,No
+TEL00962,Female,0,No,No,6,Yes,No,DSL,Yes,No internet service,Yes,No internet service,No,No,Month-to-month,Yes,Electronic check,22.53,76.5,Yes
+TEL00963,Male,0,Yes,Yes,43,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,One year,No,Credit card (automatic),47.37,2037.67,No
+TEL00964,Female,0,No,Yes,32,Yes,Yes,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,No,Electronic check,35.73,1141.37,No
+TEL00965,Male,0,Yes,No,3,Yes,Yes,Fiber optic,No,No internet service,No internet service,No internet service,No,No,Month-to-month,Yes,Bank transfer (automatic),117.57,318.42,Yes
+TEL00966,Male,0,No,No,42,Yes,Yes,DSL,No internet service,No,No internet service,No,No,Yes,One year,No,Credit card (automatic),43.56,1846.31,No
+TEL00967,Male,0,No,No,15,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),40.13,583.84,No
+TEL00968,Female,0,No,No,17,Yes,Yes,DSL,No internet service,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),82.09,1386.6,No
+TEL00969,Male,0,No,No,0,Yes,Yes,Fiber optic,No,Yes,No internet service,No,No,No internet service,One year,Yes,Mailed check,75.62,46.22,Yes
+TEL00970,Female,0,Yes,No,27,Yes,No phone service,Fiber optic,No,No,Yes,Yes,No,No,One year,Yes,Credit card (automatic),42.59,1175.18,No
+TEL00971,Female,1,Yes,No,15,Yes,No,Fiber optic,Yes,Yes,No,No,No internet service,Yes,One year,No,Bank transfer (automatic),87.04,1319.96,No
+TEL00972,Female,0,No,No,5,Yes,Yes,DSL,Yes,No,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),29.7,158.02,No
+TEL00973,Female,0,No,No,31,Yes,No,Fiber optic,No,No internet service,Yes,No,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),21.94,676.02,No
+TEL00974,Female,0,No,No,16,Yes,No,No,Yes,Yes,No internet service,No internet service,Yes,No internet service,Two year,Yes,Credit card (automatic),28.24,501.82,No
+TEL00975,Female,0,Yes,No,9,Yes,No,No,Yes,No,No,No,Yes,Yes,One year,No,Credit card (automatic),56.49,528.46,No
+TEL00976,Female,0,Yes,No,34,Yes,No,DSL,No internet service,Yes,No internet service,No internet service,No,No,Month-to-month,No,Electronic check,117.5,3976.26,Yes
+TEL00977,Female,0,Yes,No,4,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Two year,No,Mailed check,74.72,263.88,No
+TEL00978,Male,1,Yes,No,72,Yes,Yes,DSL,Yes,No,No,No,No,No,Month-to-month,No,Credit card (automatic),95.47,6888.01,No
+TEL00979,Female,0,Yes,No,34,Yes,No,DSL,No,Yes,No,No internet service,Yes,No,Two year,No,Electronic check,52.15,1771.7,No
+TEL00980,Male,0,No,No,72,No,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),91.93,6583.24,No
+TEL00981,Male,0,No,No,64,No,No,Fiber optic,No internet service,Yes,No,Yes,No,No,Two year,Yes,Mailed check,116.62,7474.39,No
+TEL00982,Male,0,Yes,No,71,Yes,Yes,Fiber optic,No,No internet service,No internet service,Yes,Yes,Yes,Two year,No,Electronic check,55.78,3953.65,No
+TEL00983,Male,0,Yes,No,39,Yes,Yes,No,Yes,No,No internet service,Yes,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),119.91,4689.76,No
+TEL00984,Male,0,Yes,No,30,Yes,No phone service,DSL,Yes,No,No internet service,No,Yes,Yes,One year,No,Credit card (automatic),83.84,2526.24,No
+TEL00985,Male,0,No,No,52,Yes,No,Fiber optic,Yes,No,No,No internet service,Yes,No,Month-to-month,No,Credit card (automatic),94.86,4917.51,No
+TEL00986,Male,0,Yes,No,5,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Mailed check,45.22,241.92,No
+TEL00987,Male,1,No,No,61,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,One year,No,Electronic check,84.31,5130.46,No
+TEL00988,Female,0,No,No,23,Yes,Yes,Fiber optic,No,No internet service,No,Yes,No,Yes,Month-to-month,No,Credit card (automatic),71.1,1624.48,No
+TEL00989,Female,1,Yes,Yes,0,No,No phone service,No,No,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),115.64,0.0,No
+TEL00990,Male,0,No,No,17,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),110.47,1906.26,No
+TEL00991,Female,0,No,No,17,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),59.67,1007.38,No
+TEL00992,Male,0,Yes,Yes,1,Yes,No,Fiber optic,Yes,No,No,No,No,No internet service,Month-to-month,No,Bank transfer (automatic),114.69,149.0,Yes
+TEL00993,Female,0,Yes,No,48,Yes,Yes,No,No,No,Yes,Yes,No internet service,No,Two year,Yes,Electronic check,108.48,5251.63,No
+TEL00994,Female,0,No,No,6,Yes,Yes,No,No,No internet service,Yes,No,Yes,No,Month-to-month,No,Electronic check,79.04,455.77,Yes
+TEL00995,Male,0,No,Yes,61,Yes,No,Fiber optic,No internet service,No,Yes,No,No internet service,No,Two year,Yes,Electronic check,28.21,1647.79,No
+TEL00996,Male,0,No,No,33,Yes,Yes,Fiber optic,Yes,Yes,No internet service,Yes,Yes,No,Two year,Yes,Credit card (automatic),36.08,1216.75,No
+TEL00997,Male,1,No,No,52,Yes,No,Fiber optic,No,Yes,No internet service,No,No,No internet service,One year,Yes,Electronic check,27.69,1431.33,No
+TEL00998,Female,0,Yes,No,24,Yes,No,No,Yes,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),30.8,717.55,No
+TEL00999,Male,0,No,No,9,Yes,Yes,No,No,No,No internet service,No,Yes,No internet service,Two year,Yes,Mailed check,117.7,1044.58,Yes
+TEL01000,Male,0,No,No,13,Yes,No,No,Yes,Yes,No internet service,No,Yes,No internet service,One year,No,Electronic check,41.22,525.49,No
